@@ -1,7 +1,5 @@
-# Bách khoa toàn thư Tiếng Anh Giao Tiếp Chuyên Ngành
+# BÁCH KHOA TOÀN THƯ TIẾNG ANH GIAO TIẾP CHUYÊN NGÀNH
 # Encyclopedia of Professional English — 24 Fields & 377 University Majors
-
-Website tĩnh song ngữ Việt–Anh (HTML/CSS/JavaScript/JSON), có thể triển khai miễn phí trên GitHub Pages và Cloudflare Pages.
 
 ## Trải nghiệm người dùng / User experience
 - Toàn bộ nhãn giao diện chính hiển thị song ngữ Việt–Anh.
