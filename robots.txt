@@ -1,4 +1,6 @@
+# Allow all search engines and AI crawlers to access the public website.
 User-agent: *
 Allow: /
 
+# XML sitemap
 Sitemap: https://tienganhgiaotiepchonguoidilam.pages.dev/sitemap.xml
