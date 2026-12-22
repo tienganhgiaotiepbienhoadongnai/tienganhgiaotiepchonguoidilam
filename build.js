@@ -23,7 +23,7 @@ const today=new Date().toISOString().slice(0,10),lm={};
  await new Promise(r=>setImmediate(r));
  const d=new JSDOM(base,{url:C.url+p.path}),q=d.window.document,$=s=>q.querySelector(s);
  const keep=p.sections||(p.pc?['careers']:['library']);
- q.querySelectorAll('main>section').forEach(s=>{if(!keep.includes(s.id))s.remove()});
+ q.querySelectorAll('main>*').forEach(s=>{if(s.tagName==='SECTION'?!keep.includes(s.id):p.path!=='/')s.remove()});
  if(p.pm||p.pc||p.pf){
   if(p.pf)X.field(p.pf); else if(p.pm)X.showMajor(p.pm); else X.showCareer(X.rows.findIndex(x=>X.careerUrl(x)===p.pc));
   if(p.pf){for(const id of ['fieldList','majorGrid','sectionTitle','fieldMeta']){const e=$('#'+id);if(e)e.innerHTML=w.document.getElementById(id).innerHTML}X.field('all')}
