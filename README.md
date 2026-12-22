@@ -1,20 +1,8 @@
-# BINEC – Communicative English for All
-
-Website tĩnh (không cần build). Tất cả tệp nằm ở thư mục gốc.
-
-| Tệp | Vai trò |
-|---|---|
-| `index.html` | Trang chính; dữ liệu 24 lĩnh vực / 47 ngành nằm trong thẻ `siteData` |
-| `binec.css`, `binec.js` | Giao diện và logic |
-| `hero.webp`, `og.jpg`, `favicon.svg` | Ảnh đầu trang, ảnh chia sẻ, biểu tượng |
-| `sitemap.xml`, `robots.txt`, `_headers` | SEO và header cho Cloudflare Pages |
-| `google…html`, `BingSiteAuth.xml`, `yandex…html` | Xác minh công cụ tìm kiếm (giữ nguyên) |
-
-## Điền thông tin lớp học
-Mở `binec.js`, tìm `SITE_PROFILE` và điền `teacherBio`, `schedule`, `fees`, `testimonials`. Trường để trống sẽ tự ẩn.
-
-## Triển khai
-Cloudflare Pages: không cần lệnh build, thư mục xuất bản là thư mục gốc. Sau khi deploy, mở `/` và kiểm tra trên điện thoại.
-
-## Lưu ý
-Mở trực tiếp `index.html` bằng file vẫn chạy được. Học liệu cần được thẩm định chuyên môn trước khi dùng như tài liệu chính thức.
+# Tiếng Anh Giao Tiếp Cho Người Đi Làm
+- SEO các tab, tên, địa chỉ, SĐT: `seo.config.json`. Mẫu SEO trang ngành/nghề/lĩnh vực: hàm `meta` trong `build.js`.
+- Nội dung, giao diện: `template.html`, `data.js`, `binec.js`, `binec.css`. KHÔNG sửa các file .html được build ra.
+- Build: `npm ci && npm run build`. Đẩy lên nhánh `main` thì GitHub Actions tự build và commit.
+- Thêm ngành (bài mới): thêm vào `majors` trong `data.js`.
+- Thêm tab: thêm `<section id="...">` vào `template.html` (kèm liên kết menu `#id`), rồi thêm một mục vào `tabs` trong `seo.config.json`.
+- Cloudflare Pages: không cần lệnh build, thư mục xuất là gốc `/`. `node_modules` không được commit.
+- Link cũ dạng `#neo` được chuyển bằng JavaScript (máy chủ không nhận được phần sau dấu #, nên không làm 301 được).

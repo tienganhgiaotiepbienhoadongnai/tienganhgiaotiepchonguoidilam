@@ -1,6 +1,9 @@
-const DATA=JSON.parse(document.getElementById('siteData').textContent);
+const DATA=window.SITE_DATA;
 const fields=DATA.fields, majors=DATA.majors;
-const $=s=>document.querySelector(s);
+const $=s=>document.querySelector(s)||document.createElement('input');
+const slug=t=>t.toLowerCase().normalize('NFD').replace(/[\u0300-\u036f]/g,'').replace(/đ/g,'d').replace(/[^a-z0-9]+/g,'-').replace(/^-|-$/g,'');
+const majorUrl=c=>'/nganh-'+slug(majors.find(m=>m.code===c).vi);
+const careerUrl=x=>'/nghe-'+slug(x.title+' '+x.code);
 let activeField='all';
 const savedKey='binec2_saved_majors';
 const getSaved=()=>{try{return JSON.parse(localStorage.getItem(savedKey)||'[]')}catch(e){return []}};
@@ -23,7 +26,7 @@ function renderMajors(){
  $('#fieldDescription').textContent=activeField==='all'?'Tìm kiếm là tùy chọn. Bạn cũng có thể chọn trực tiếp lĩnh vực và thẻ ngành bên dưới.':(f.description||'')+' '+(f.description_en||'');
  $('#fieldMeta').innerHTML=activeField!=='all'&&f?.groups?.length?`<div class="field-focus"><b>Nhóm chuyên môn và trọng tâm học tập · Study areas</b><div class="chips">${f.groups.map(x=>`<span class="chip">${esc(x)}</span>`).join('')}</div></div>`:'';
  $('#majorGrid').innerHTML=list.length?list.map(m=>`<article class="major-card" role="button" tabindex="0" data-major="${esc(m.code)}"><span class="code">${m.official_code===false?'MÃ THAM CHIẾU · REFERENCE ID:':'MÃ NGÀNH · MAJOR CODE:'} ${esc(m.code)}</span><h4>${esc(m.vi)}</h4><p class="major-en">${esc(m.en)}</p><p>${esc(m.description)}</p><p>${esc((m.specializations||[]).slice(0,3).join(' · '))}</p><p class="translation">${(m.vocabulary||[]).length} từ · ${(m.dialogues||[]).length} hội thoại · ${(m.practice||[]).length} câu hỏi</p><span class="open-hint">Mở chương học · Open chapter →</span></article>`).join(''):'<div class="empty">Không tìm thấy kết quả · No results found. Hãy xóa từ khóa hoặc chọn lĩnh vực khác.</div>';
- document.querySelectorAll('[data-major]').forEach(c=>{c.onclick=()=>showMajor(c.dataset.major);c.onkeydown=e=>{if(e.key==='Enter'||e.key===' '){e.preventDefault();showMajor(c.dataset.major)}}});
+ document.querySelectorAll('[data-major]').forEach(c=>{c.onclick=()=>location.href=majorUrl(c.dataset.major);c.onkeydown=e=>{if(e.key==='Enter'||e.key===' '){e.preventDefault();location.href=majorUrl(c.dataset.major)}}});
 }
 function showMajor(code){
  const m=majors.find(x=>x.code===code);if(!m)return;
@@ -51,10 +54,10 @@ function showMajor(code){
  <h3>5. Tình huống thực tế · Real-life workplace situations</h3>${situations}
  <h3>6. Luyện tập và ôn tập · Practice & review</h3>${practice}
  <p class="translation">Ghi chú học thuật · Academic note: Các lộ trình bổ sung là chương học tham khảo được biên soạn để hỗ trợ học tiếng Anh chuyên ngành; mã REF là mã nội bộ, không thay thế mã ngành tuyển sinh. Nội dung cần được đối chiếu với chương trình đào tạo và quy định chuyên môn của từng cơ sở trước khi sử dụng như tài liệu chính thức.</p>`;
- $('#back').onclick=()=>{$('#detail').classList.add('hidden');$('#majorGrid').scrollIntoView({behavior:'smooth',block:'start'})};
+ $('#back').onclick=()=>{if(document.body.dataset.pm){location.href='/thu-vien';return}$('#detail').classList.add('hidden');$('#majorGrid').scrollIntoView({behavior:'smooth',block:'start'})};
  $('#saveMajor').onclick=()=>{let a=getSaved();a=a.includes(m.code)?a.filter(x=>x!==m.code):[...a,m.code];setSaved(a);$('#saveMajor').classList.toggle('saved',a.includes(m.code));$('#saveMajor').textContent=a.includes(m.code)?'★ Đã lưu':'☆ Lưu học liệu';$('#resultCount').textContent=`Hiển thị ${document.querySelectorAll('.major-card').length}/${majors.length} ngành và lộ trình · ${a.length} mục đã lưu`;};
  $('#printMajor').onclick=()=>window.print();
- $('#shareMajor').onclick=async()=>{const url=location.origin+location.pathname+'?major='+encodeURIComponent(m.code)+'#library';try{if(navigator.share)await navigator.share({title:m.vi+' · '+m.en,text:'Học liệu BINEC: '+m.vi+' / '+m.en,url});else if(navigator.clipboard){await navigator.clipboard.writeText(url);$('#shareMajor').textContent='Đã sao chép liên kết';}}catch(e){}};
+ $('#shareMajor').onclick=async()=>{const url=location.origin+majorUrl(m.code);try{if(navigator.share)await navigator.share({title:m.vi+' · '+m.en,text:'Học liệu BINEC: '+m.vi+' / '+m.en,url});else if(navigator.clipboard){await navigator.clipboard.writeText(url);$('#shareMajor').textContent='Đã sao chép liên kết';}}catch(e){}};
  document.querySelectorAll('[data-check]').forEach(b=>b.onclick=()=>{const i=+b.dataset.check,p=m.practice[i],v=document.querySelector(`input[name="q${i}"]:checked`);$('#feedback'+i).textContent=!v?'Hãy chọn một đáp án · Please select an answer.':(+v.value===p.answer?'Chính xác · Correct! ':'Chưa chính xác · Not quite. ')+(p.explanation||'');});
  $('#detail').scrollIntoView({behavior:'smooth',block:'start'});
 }
@@ -100,7 +103,7 @@ function renderCareers(){
    <span class="open-hint">Mở hồ sơ nghề nghiệp →</span></article>`;
  }).join(''):'<div class="empty-state">Không tìm thấy vị trí phù hợp. Hãy thử từ khóa rộng hơn hoặc bỏ bộ lọc.</div>';
  document.querySelectorAll('[data-career]').forEach(el=>{
-  const open=()=>showCareer(+el.dataset.career);
+  const open=()=>location.href=careerUrl(careerRows()[+el.dataset.career]);
   el.onclick=open;el.onkeydown=e=>{if(e.key==='Enter'||e.key===' '){e.preventDefault();open();}};
  });
 }
@@ -135,7 +138,7 @@ function showCareer(index){
  <h3>6. Hội thoại tham khảo · Workplace dialogues</h3><div class="detail-columns">${dialogue||'<div class="detail-box"><p>Chọn hội thoại trong hồ sơ ngành liên quan, phân vai, đổi thông tin và thực hiện lại không nhìn văn bản.</p></div>'}</div>
  <h3>7. Bài tập dự án nghề nghiệp · Performance task</h3><div class="detail-box"><b>Tình huống</b><p>Bạn nhận được một yêu cầu công việc có một số thông tin chưa rõ. Hãy đọc yêu cầu, nghe/đọc phần cập nhật, đặt câu hỏi để xác nhận, đề xuất bước xử lý và viết email tóm tắt thỏa thuận.</p><b>Tiêu chí hoàn thành</b><ul><li>Thông tin chính xác và không tự suy diễn dữ kiện còn thiếu.</li><li>Câu hỏi rõ ràng, lịch sự; phản hồi đúng trọng tâm.</li><li>Bài nói có cấu trúc, dễ theo dõi.</li><li>Email nêu rõ việc cần làm, người phụ trách và thời hạn nếu đã được cung cấp.</li></ul></div>
  <p class="site-note">Lưu ý: hồ sơ nghề nghiệp là lộ trình học tiếng Anh ứng dụng được phát triển từ dữ liệu ngành hiện có. Nhiệm vụ minh họa cần được chuyên gia nghề nghiệp/đơn vị sử dụng lao động thẩm định trước khi dùng như mô tả công việc chính thức.</p>`;
- $('#careerBack').onclick=()=>{$('#careerDetail').classList.add('hidden');activeCareerIndex=-1;renderCareers();$('#careerGrid').scrollIntoView({behavior:'smooth',block:'start'});};
+ $('#careerBack').onclick=()=>{if(document.body.dataset.pc){location.href='/nghe-nghiep';return}$('#careerDetail').classList.add('hidden');activeCareerIndex=-1;renderCareers();$('#careerGrid').scrollIntoView({behavior:'smooth',block:'start'});};
  $('#careerDetail').scrollIntoView({behavior:'smooth',block:'start'});
 }
 function setupCareerFilters(){
@@ -214,7 +217,7 @@ function renderSample(){
  +(d?`<h4>Hội thoại: ${esc(d.title)}</h4>${(d.lines||[]).slice(0,4).map(l=>`<p class="try-line"><b>${esc(l.speaker)}:</b> ${esc(l.en)} ${spk(l.en)}<br><span class="translation">${esc(l.vi)}</span></p>`).join('')}`:'')
  +(p?`<h4>Thử một câu hỏi</h4><fieldset class="try-fs" style="border:0;padding:0;margin:0"><legend class="try-q" style="font-size:15px">${esc(p.question)}</legend>${(p.options||[]).map((o,j)=>`<label style="display:block;margin:6px 0"><input type="radio" name="tryq" value="${j}"> ${esc(o)}</label>`).join('')}</fieldset><button type="button" class="btn ghost" id="tryCheck">Kiểm tra đáp án</button><p class="try-fb" id="tryFb" aria-live="polite"></p>`:'')
  +'<div class="try-actions"><button type="button" class="btn primary" id="openSample">Mở toàn bộ bài học</button></div>';
- $('#openSample').onclick=()=>{showMajor(m.code)};
+ $('#openSample').onclick=()=>{location.href=majorUrl(m.code)};
  if(p)$('#tryCheck').onclick=()=>{const v=document.querySelector('input[name="tryq"]:checked');$('#tryFb').textContent=!v?'Hãy chọn một đáp án.':(+v.value===p.answer?'Chính xác. ':'Chưa chính xác. ')+p.explanation};
 }
 function renderClassInfo(){
@@ -226,3 +229,9 @@ function renderClassInfo(){
 $('.skill-tabs').addEventListener('keydown',e=>{const t=[...document.querySelectorAll('.skill-tab')],i=t.indexOf(document.activeElement);if(i<0||!['ArrowRight','ArrowLeft'].includes(e.key))return;e.preventDefault();const n=t[(i+(e.key==='ArrowRight'?1:t.length-1))%t.length];n.focus();n.click()});
 if(canSpeak){const g=$('#dictionaryGrid');const add=()=>g.querySelectorAll('.directory-item>b:not([data-a])').forEach(b=>{b.dataset.a=1;b.insertAdjacentHTML('beforeend',' '+spk(b.firstChild.textContent.trim()))});new MutationObserver(add).observe(g,{childList:true});add()}
 renderLevelCheck();renderSample();renderClassInfo();
+
+;(()=>{const d=document.body.dataset,p=Element.prototype,sv=p.scrollIntoView;p.scrollIntoView=()=>{};
+if(d.pf){activeField=d.pf;renderFields();renderMajors()}
+if(d.pm)showMajor(d.pm);
+if(d.pc)showCareer(careerRows().findIndex(x=>careerUrl(x)===d.pc));
+p.scrollIntoView=sv;})();
