@@ -1,0 +1,27 @@
+import json,re
+def sub(f,a,b,n=1):
+    s=open(f,encoding='utf8').read(); assert a in s,(f,a); open(f,'w',encoding='utf8').write(s.replace(a,b) if n==0 else s.replace(a,b,n))
+S='-tieng-anh-giao-tiep-cho-nguoi-di-lam'
+sub('binec.js',"slug(majors.find(m=>m.code===c).vi);",f"slug(majors.find(m=>m.code===c).vi)+'{S}';")
+sub('binec.js',"slug(x.title+' '+x.code);",f"slug(x.title)+'{S}';")
+for p in ['thu-vien','nghe-nghiep']: sub('binec.js',f"location.href='/{p}'",f"location.href='/{p}{S}'")
+C=json.load(open('seo.config.json',encoding='utf8'))
+C['tabs'][0]['desc']=C['tabs'][0]['desc'].replace('Tiếng anh','Tiếng Anh')
+C['tabs'].append({"slug":"lop-hoc","nav":"#lop","sections":[],"title":"Lớp tiếng Anh giao tiếp Biên Hoà cho người đi làm","desc":"Lớp tiếng Anh giao tiếp tại Biên Hoà cho người đi làm: đối tượng, lộ trình tự rèn luyện, câu hỏi thường gặp. Gọi hoặc Zalo Thầy Trần 0903 774 745.","keywords":"","tags":"#LopTiengAnhBienHoa"})
+json.dump(C,open('seo.config.json','w',encoding='utf8'),ensure_ascii=False,indent=1)
+b='build.js'
+sub(b,"const C=require","const X2=require('./content.js'),S=X2.S;\nconst C=require")
+sub(b,"path:'/'+t.slug","path:t.slug?'/'+t.slug+S:'/'")
+sub(b,"'/linh-vuc-'+X.slug(f.vi)","'/linh-vuc-'+X.slug(f.vi)+S")
+sub(b,"for(const x of X.rows)add(","const done=new Set();for(const x of X.rows)if(!done.has(x.title)&&done.add(x.title))add(")
+sub(b,"cnt[x.title]>1?x.title+' '+x.code:x.title","x.title")
+sub(b,"navMap['#'+s]='/'+t.slug","navMap['#'+s]=t.slug?'/'+t.slug+S:'/'")
+sub(b,"'/thu-vien'+location.search",f"'/thu-vien{S}'+location.search",0)
+sub(b,"['/thu-vien','/nghe-nghiep'].includes(p.path)","['/thu-vien'+S,'/nghe-nghiep'+S].includes(p.path)")
+sub(b,"p.path==='/thu-vien'?","p.path==='/thu-vien'+S?")
+sub(b," $('main').insertAdjacentHTML"," const extra=p.path==='/'?X2.links:p.slug==='lop-hoc'?X2.lop:p.pm?X2.major(p.path.slice(7,-S.length)):'';if(extra)$('main').insertAdjacentHTML('beforeend',extra);\n $('main').insertAdjacentHTML")
+sub(b,"<meta name=\"keywords\" content=\"${a(p.keywords)}\">","")
+sub(b,"areaServed:'Biên Hoà'","areaServed:'Biên Hoà',geo:{'@type':'GeoCoordinates',latitude:10.967727,longitude:106.893912},sameAs:['https://zalo.me/0903774745']")
+sub(b,"p.slug==='lien-he'","(p.slug==='lien-he'||p.slug==='lop-hoc')")
+sub(b,".replace(/0903[ .]",".replace(/Biên Hòa/g,'Biên Hoà').replace(/0903[ .]")
+sub(b,"'/template / 301\\n/template.html / 301\\n'","'/template / 301\\n/template.html / 301\\n'+[...new Set([...C.tabs.filter(t=>t.slug&&t.slug!=='lop-hoc').map(t=>`/${t.slug} /${t.slug}${S} 301`),...X.majors.map(m=>X.majorUrl(m.code)).map(u=>`${u.slice(0,-S.length)} ${u} 301`),...pages.filter(o=>o.pf).map(o=>`${o.path.slice(0,-S.length)} ${o.path} 301`),...X.rows.map(x=>`/nghe-${X.slug(x.title+' '+x.code)} ${X.careerUrl(x)} 301`)])].join('\\n')+'\\n'")
