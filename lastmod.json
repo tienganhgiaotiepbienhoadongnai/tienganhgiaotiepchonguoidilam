@@ -1,886 +1,666 @@
 {
  "/": {
-  "h": "ec23f98f96b742f5736c07d3ab6220f2",
-  "d": "2026-12-22"
- },
- "/hoc-thu": {
-  "h": "7dd9b123bf6181735a2b95047efe3128",
-  "d": "2026-12-22"
- },
- "/thu-vien": {
-  "h": "917313ed44235059280795cbe70ff315",
-  "d": "2026-12-22"
- },
- "/nghe-nghiep": {
-  "h": "33d099dd21fff14cc048f9f9b518db1d",
-  "d": "2026-12-22"
- },
- "/tu-dien": {
-  "h": "b39cb054948f6b609ac546c85ee79bb1",
-  "d": "2026-12-22"
- },
- "/ky-nang": {
-  "h": "8700b9cb28ed990f42c9b597dc2332a4",
-  "d": "2026-12-22"
- },
- "/giang-vien": {
-  "h": "ec506aaba7a535c3eb74d9981d12b3e5",
-  "d": "2026-12-22"
- },
- "/gioi-thieu": {
-  "h": "652db083764ee8a77fb4fb97e3f23962",
-  "d": "2026-12-22"
- },
- "/lien-he": {
-  "h": "ff2512ac42312bdcdef30218f1b07db4",
-  "d": "2026-12-22"
- },
- "/nganh-quan-tri-kinh-doanh": {
-  "h": "548e601798605241b2ac67eabda1b3cf",
-  "d": "2026-12-22"
- },
- "/nganh-ky-thuat-phan-mem": {
-  "h": "bd0b43469f63856f81a20a41d898ffdb",
-  "d": "2026-12-22"
- },
- "/nganh-ke-toan": {
-  "h": "82dae04620998d13985c057de0e5c8ae",
-  "d": "2026-12-22"
- },
- "/nganh-y-khoa": {
-  "h": "a810f2f15478820b5b2af9eb1a80303a",
-  "d": "2026-12-22"
- },
- "/nganh-quan-tri-khach-san": {
-  "h": "2e82f500cc92f36b4abe698c31c5d3d0",
-  "d": "2026-12-22"
- },
- "/nganh-cong-nghe-thong-tin": {
-  "h": "d0da348c75fcbb53db801df0964fd79b",
-  "d": "2026-12-22"
- },
- "/nganh-tai-chinh-ngan-hang": {
-  "h": "47b72be0f06c2ea48a96f5a08aa98b69",
-  "d": "2026-12-22"
- },
- "/nganh-marketing": {
-  "h": "443591fb007931943a78c4809c8f9ba8",
-  "d": "2026-12-22"
- },
- "/nganh-ky-thuat-dien": {
-  "h": "f05695a1142e7d396ae04909ef7f6f23",
-  "d": "2026-12-22"
- },
- "/nganh-kien-truc": {
-  "h": "0a63f75ebf53ffe0ec5ac0d7bf586360",
-  "d": "2026-12-22"
- },
- "/nganh-ky-thuat-hoa-hoc": {
-  "h": "8a28b51b3b12c21b89bd02d54f8d7bc3",
-  "d": "2026-12-22"
- },
- "/nganh-nong-nghiep": {
-  "h": "bae01f079355633e10d3d8bccedc4471",
-  "d": "2026-12-22"
- },
- "/nganh-ky-thuat-co-khi": {
-  "h": "b37cc7578940a78629db3dfef2d3b675",
-  "d": "2026-12-22"
- },
- "/nganh-su-pham-tieng-anh": {
-  "h": "514584aaa20ca58d633483b3dbf73b44",
-  "d": "2026-12-22"
- },
- "/nganh-giao-duc-mam-non": {
-  "h": "1bb646a47ae460889edd244cae761e4d",
-  "d": "2026-12-22"
- },
- "/nganh-thiet-ke-do-hoa": {
-  "h": "80b1071d0495723c1f2a23e14a422416",
-  "d": "2026-12-22"
- },
- "/nganh-am-nhac": {
-  "h": "70163504faa5ba6345f4f1b3fd596718",
-  "d": "2026-12-22"
- },
- "/nganh-ngon-ngu-anh": {
-  "h": "01900917e56abdb15ef7370750c1f20a",
-  "d": "2026-12-22"
- },
- "/nganh-quan-he-quoc-te": {
-  "h": "15ea86427b53bf4da2e06b02865b5774",
-  "d": "2026-12-22"
- },
- "/nganh-bao-chi": {
-  "h": "eca021a6247b5c28536f499cdf1c4a9b",
-  "d": "2026-12-22"
- },
- "/nganh-truyen-thong-da-phuong-tien": {
-  "h": "e80c80b5b4c83ab9c9827adfa8d52f21",
-  "d": "2026-12-22"
- },
- "/nganh-luat-kinh-te": {
-  "h": "7a0b64791813aaf1d0b0c59fd425a75e",
-  "d": "2026-12-22"
- },
- "/nganh-luat-dan-su": {
-  "h": "40615bd32f571b8db2bb796d7b65d17c",
-  "d": "2026-12-22"
- },
- "/nganh-cong-nghe-sinh-hoc": {
-  "h": "c73d637edb1a6c49bae86cdafe032509",
-  "d": "2026-12-22"
- },
- "/nganh-sinh-hoc": {
-  "h": "2c61f05dc60ee2a3bea2ce24f4658ee1",
-  "d": "2026-12-22"
- },
- "/nganh-hoa-hoc": {
-  "h": "0eb2b4abb902d00efd95b43c7a6507ab",
-  "d": "2026-12-22"
- },
- "/nganh-vat-ly": {
-  "h": "d715ab499f918777b1f7b705fb86ddd5",
-  "d": "2026-12-22"
- },
- "/nganh-toan-hoc-ung-dung": {
-  "h": "94089a8b50d095c16d2505749b6a0dd3",
-  "d": "2026-12-22"
- },
- "/nganh-thong-ke-va-phan-tich-du-lieu": {
-  "h": "5a881285ece14a84ab1fb4ef617ece78",
-  "d": "2026-12-22"
- },
- "/nganh-cong-nghe-ky-thuat-co-dien-tu": {
-  "h": "3cce81c834a30fe737d08bceca85d1aa",
-  "d": "2026-12-22"
- },
- "/nganh-cong-nghe-ky-thuat-o-to": {
-  "h": "1ce22f23f2b8c09468a9b684c7936bfd",
-  "d": "2026-12-22"
- },
- "/nganh-cong-nghe-thuc-pham": {
-  "h": "b146ad09c041b6beebba4167159d6911",
-  "d": "2026-12-22"
- },
- "/nganh-cong-nghe-det-may": {
-  "h": "e613c5d5ebc042c3869e8f0fe394d207",
-  "d": "2026-12-22"
- },
- "/nganh-thu-y": {
-  "h": "5ddecf8b2df5bbbd6fd23e399c13b93e",
-  "d": "2026-12-22"
- },
- "/nganh-chan-nuoi": {
-  "h": "7581da3d707f6a391385a5c17e9e7fbc",
-  "d": "2026-12-22"
- },
- "/nganh-cong-tac-xa-hoi": {
-  "h": "38ac69c1d011da384cea4961cf96d2c4",
-  "d": "2026-12-22"
- },
- "/nganh-phat-trien-cong-dong": {
-  "h": "96ae5419bd41a5cce6e556bafa5078e6",
-  "d": "2026-12-22"
- },
- "/nganh-logistics-va-quan-ly-chuoi-cung-ung": {
-  "h": "b52c8e39c4bca0035b05d4f7bb88ef14",
-  "d": "2026-12-22"
- },
- "/nganh-khai-thac-van-tai": {
-  "h": "9c2f1199407157b67a1bb5b12354c1e7",
-  "d": "2026-12-22"
- },
- "/nganh-khoa-hoc-moi-truong": {
-  "h": "253c66dfb7e225461419f01df42d1e30",
-  "d": "2026-12-22"
- },
- "/nganh-quan-ly-tai-nguyen-va-moi-truong": {
-  "h": "2fb77b465c89d978fe356a19e559dc5c",
-  "d": "2026-12-22"
- },
- "/nganh-quan-ly-nha-nuoc-ve-an-ninh-trat-tu": {
-  "h": "86e656659e93beb3933596d56c7736eb",
-  "d": "2026-12-22"
- },
- "/nganh-quan-ly-quoc-phong-va-an-ninh": {
-  "h": "750b290ef9bd4ec3e0dbb5af9db3029b",
-  "d": "2026-12-22"
- },
- "/nganh-tam-ly-hoc": {
-  "h": "139067301462936e8ce0b4755eb14214",
-  "d": "2026-12-22"
- },
- "/nganh-xa-hoi-hoc": {
-  "h": "0de34fe1973afbb7758a5d50e3a4e8cf",
-  "d": "2026-12-22"
- },
- "/nganh-quan-tri-dich-vu": {
-  "h": "5c7b6a82ebe6f59143fa3b942549b4b2",
-  "d": "2026-12-22"
- },
- "/nganh-quan-tri-ban-le": {
-  "h": "131b7d8ba4c367edd99c48666b7d9fa9",
-  "d": "2026-12-22"
- },
- "/linh-vuc-khoa-hoc-giao-duc-va-dao-tao-giao-vien": {
-  "h": "031d1478010cd88fe7f81364bba10c90",
-  "d": "2026-12-22"
- },
- "/linh-vuc-nghe-thuat": {
-  "h": "f8da4a22edf09935a81a5ba91f2734da",
-  "d": "2026-12-22"
- },
- "/linh-vuc-nhan-van": {
-  "h": "1d29116eba3e839b34021789eb1230de",
-  "d": "2026-12-22"
- },
- "/linh-vuc-bao-chi-va-thong-tin": {
-  "h": "7c2ff326dd719388103cbcd48925bd83",
-  "d": "2026-12-22"
- },
- "/linh-vuc-kinh-doanh-va-quan-ly": {
-  "h": "33bd72ef16601d0587f0715ccc632cd9",
-  "d": "2026-12-22"
- },
- "/linh-vuc-phap-luat": {
-  "h": "570c0a92c84e7c1cb6832b66cd034e86",
-  "d": "2026-12-22"
- },
- "/linh-vuc-khoa-hoc-su-song": {
-  "h": "a6675184b18896123a657177feec4fd4",
-  "d": "2026-12-22"
- },
- "/linh-vuc-khoa-hoc-tu-nhien": {
-  "h": "397b03a295099466c2ac99b239b37dd9",
-  "d": "2026-12-22"
- },
- "/linh-vuc-toan-va-thong-ke": {
-  "h": "f4825663daf5fe5f55f0974624ccb268",
-  "d": "2026-12-22"
- },
- "/linh-vuc-may-tinh-va-cong-nghe-thong-tin": {
-  "h": "eec0a79790e0341257fb6df4aa5f3d80",
-  "d": "2026-12-22"
- },
- "/linh-vuc-cong-nghe-ky-thuat": {
-  "h": "8fec39000ebe88ec6c57bdbc38e1ab97",
-  "d": "2026-12-22"
- },
- "/linh-vuc-ky-thuat": {
-  "h": "74e247a188e0f1ae8be9310889407fa1",
-  "d": "2026-12-22"
- },
- "/linh-vuc-san-xuat-va-che-bien": {
-  "h": "91d1418506b1c72f9de0a4b8a69d06c4",
-  "d": "2026-12-22"
- },
- "/linh-vuc-kien-truc-va-xay-dung": {
-  "h": "a061f8f4d2d76898ddcee4dc7f426d2a",
-  "d": "2026-12-22"
- },
- "/linh-vuc-nong-lam-nghiep-va-thuy-san": {
-  "h": "0151b121d58a61fef92ce503735e8c9e",
-  "d": "2026-12-22"
- },
- "/linh-vuc-thu-y": {
-  "h": "071f76df126f90b59fdf2826ee36320c",
-  "d": "2026-12-22"
- },
- "/linh-vuc-suc-khoe": {
-  "h": "b2d34aeae58ce6ce23c0595be3105a49",
-  "d": "2026-12-22"
- },
- "/linh-vuc-dich-vu-xa-hoi": {
-  "h": "2babf53e9496fbd7d39e641b2164cd0f",
-  "d": "2026-12-22"
- },
- "/linh-vuc-du-lich-khach-san-the-thao-va-dich-vu-ca-nhan": {
-  "h": "67590a2abd24cac15a26e1fe2923e8f7",
-  "d": "2026-12-22"
- },
- "/linh-vuc-dich-vu-van-tai": {
-  "h": "469bcdd6dd779b0d89c7ecdea9f10381",
-  "d": "2026-12-22"
- },
- "/linh-vuc-moi-truong-va-bao-ve-moi-truong": {
-  "h": "425c3cb8c4370555cf732f9dcb0854bc",
-  "d": "2026-12-22"
- },
- "/linh-vuc-an-ninh-quoc-phong": {
-  "h": "e1c9ac66a73185bdf3dd3a642b8f6b97",
-  "d": "2026-12-22"
- },
- "/linh-vuc-khoa-hoc-xa-hoi-va-hanh-vi": {
-  "h": "cb56f56f71e8078f2169e0c784173c69",
-  "d": "2026-12-22"
- },
- "/linh-vuc-dich-vu": {
-  "h": "44421d37785cf4136f783d73125920ca",
-  "d": "2026-12-22"
- },
- "/nghe-chuyen-vien-nhan-su-hr-specialist-7340101": {
-  "h": "0e19536b6b7c7e696ae931a9e2c737cd",
-  "d": "2026-12-22"
- },
- "/nghe-truong-phong-kinh-doanh-sales-manager-7340101": {
-  "h": "b44d1130b3d1def69c1bec1a4a371d94",
-  "d": "2026-12-22"
- },
- "/nghe-chuyen-vien-phat-trien-kinh-doanh-business-development-executive-7340101": {
-  "h": "bae44ec4f09917c39c8dc1bb94740bfd",
-  "d": "2026-12-22"
- },
- "/nghe-quan-ly-van-hanh-operations-manager-7340101": {
-  "h": "a5e2506d6f76d7b8442ea721f99535f0",
-  "d": "2026-12-22"
- },
- "/nghe-ky-su-phan-mem-software-engineer-7480103": {
-  "h": "45d50015f239bd0a4639c67bcf0d9bf8",
-  "d": "2026-12-22"
- },
- "/nghe-ky-su-kiem-thu-qa-engineer-7480103": {
-  "h": "0069ffbe4fa6b1f6b8468e3c32796c76",
-  "d": "2026-12-22"
- },
- "/nghe-ky-su-devops-devops-engineer-7480103": {
-  "h": "abcc829a95a203138d35e9600ba1c88c",
-  "d": "2026-12-22"
- },
- "/nghe-quan-ly-san-pham-product-manager-7480103": {
-  "h": "2a24505c75fe9618cb94c5fa01724118",
-  "d": "2026-12-22"
- },
- "/nghe-ke-toan-vien-accountant-7340301": {
-  "h": "40863d45e783a91f41098f34e3b9e573",
-  "d": "2026-12-22"
- },
- "/nghe-chuyen-vien-phan-tich-tai-chinh-financial-analyst-7340301": {
-  "h": "4a1be00e16a798863157c3f4f73c2cd0",
-  "d": "2026-12-22"
- },
- "/nghe-kiem-toan-vien-noi-bo-internal-auditor-7340301": {
-  "h": "674ade06ac7a8329577af27a48e1e78c",
-  "d": "2026-12-22"
- },
- "/nghe-bac-si-da-khoa-general-practitioner-7720101": {
-  "h": "a6b8997448c572d0f93b2dd32907e007",
-  "d": "2026-12-22"
- },
- "/nghe-bac-si-noi-khoa-internist-7720101": {
-  "h": "00cdd96431058b89cf9f997ccaf5c1f6",
-  "d": "2026-12-22"
- },
- "/nghe-giam-sat-le-tan-front-office-supervisor-7810103": {
-  "h": "b2caba3ef3ab1e409387ebc3fce92e5b",
-  "d": "2026-12-22"
- },
- "/nghe-quan-ly-buong-phong-housekeeping-manager-7810103": {
-  "h": "01a134c4333487a4823bd7f10fadf9a1",
-  "d": "2026-12-22"
- },
- "/nghe-it-support-specialist-7480201": {
-  "h": "aa863d57c6af4ae82fbe186b68aa6fdc",
-  "d": "2026-12-22"
- },
- "/nghe-systems-administrator-7480201": {
-  "h": "6a203a3150070e32f942a24f3228cfda",
-  "d": "2026-12-22"
- },
- "/nghe-application-developer-7480201": {
-  "h": "c067527c717c81878d9e46b441e27a83",
-  "d": "2026-12-22"
- },
- "/nghe-financial-analyst-7340201": {
-  "h": "e4e857329abe0996b77439a4547e9525",
-  "d": "2026-12-22"
- },
- "/nghe-relationship-manager-7340201": {
-  "h": "06d20a3c7ca992ef2ebe6130f7bdca30",
-  "d": "2026-12-22"
- },
- "/nghe-risk-officer-7340201": {
-  "h": "d08cc22d13e993d4e1fd57bcdde2ad62",
-  "d": "2026-12-22"
- },
- "/nghe-digital-marketing-executive-7340115": {
-  "h": "5b156f34aa652ae5d97d2091b5036515",
-  "d": "2026-12-22"
- },
- "/nghe-brand-manager-7340115": {
-  "h": "ffd70793fd9bae8af98d593537cdc7ad",
-  "d": "2026-12-22"
- },
- "/nghe-market-researcher-7340115": {
-  "h": "7fd031b8eb98024dfb51f2f73e5b6336",
-  "d": "2026-12-22"
- },
- "/nghe-electrical-engineer-7520201": {
-  "h": "1d105a0d02308e292b5509e48f2099c6",
-  "d": "2026-12-22"
- },
- "/nghe-maintenance-engineer-7520201": {
-  "h": "1d090e1d1593a28f3d61fce42e94383e",
-  "d": "2026-12-22"
- },
- "/nghe-control-engineer-7520201": {
-  "h": "621e83e79550543e727f95d483e370d1",
-  "d": "2026-12-22"
- },
- "/nghe-architect-7580101": {
-  "h": "51ab4884e245568788f7e8a0ab240545",
-  "d": "2026-12-22"
- },
- "/nghe-design-coordinator-7580101": {
-  "h": "64176dd9d9c91c9b9625a05ffd06dd86",
-  "d": "2026-12-22"
- },
- "/nghe-bim-modeler-7580101": {
-  "h": "28533a3d0496090f6fa41991a8af0745",
-  "d": "2026-12-22"
- },
- "/nghe-process-engineer-7520301": {
-  "h": "b7214fe7a5902f85ef7028c63021117d",
-  "d": "2026-12-22"
- },
- "/nghe-production-engineer-7520301": {
-  "h": "848c953f09474f1de14aed460e238949",
-  "d": "2026-12-22"
- },
- "/nghe-hse-engineer-7520301": {
-  "h": "9f507ce24f67ae2157c1c443201d66a5",
-  "d": "2026-12-22"
- },
- "/nghe-agronomist-7620101": {
-  "h": "e164217fb778be9d6cf0150970745f2d",
-  "d": "2026-12-22"
- },
- "/nghe-farm-manager-7620101": {
-  "h": "42e334ffd14f9908be0bbc5be7a185d9",
-  "d": "2026-12-22"
- },
- "/nghe-crop-specialist-7620101": {
-  "h": "45e9b914903fea7067437bea3b4be388",
-  "d": "2026-12-22"
- },
- "/nghe-mechanical-engineer-7520103": {
-  "h": "c95fb40d601d4c4d709fc260049ef14b",
-  "d": "2026-12-22"
- },
- "/nghe-maintenance-supervisor-7520103": {
-  "h": "b50168376a4413bbf2432ad772a6cdef",
-  "d": "2026-12-22"
- },
- "/nghe-cad-designer-7520103": {
-  "h": "c47a4a9db310950c2810129a0e330b8b",
-  "d": "2026-12-22"
- },
- "/nghe-chuyen-vien-hoc-thuat-academic-officer-ref-14-01": {
-  "h": "6a13bfd47806d9b8440eb6ab7397aa90",
-  "d": "2026-12-22"
- },
- "/nghe-giao-vien-teacher-ref-14-01": {
-  "h": "62707416b86945c0acfe5cf7dd498a74",
-  "d": "2026-12-22"
- },
- "/nghe-dieu-phoi-chuong-trinh-programme-coordinator-ref-14-01": {
-  "h": "62e104417930c7d893fe9caa00fe9434",
-  "d": "2026-12-22"
- },
- "/nghe-chuyen-vien-hoc-thuat-academic-officer-ref-14-02": {
-  "h": "0c93d8d51dac7ecb82a3d1ebb8387d13",
-  "d": "2026-12-22"
- },
- "/nghe-giao-vien-teacher-ref-14-02": {
-  "h": "286e565b13395955a7810afb4285a2c7",
-  "d": "2026-12-22"
- },
- "/nghe-dieu-phoi-chuong-trinh-programme-coordinator-ref-14-02": {
-  "h": "7df17a08fedebd3866f44662a5a97e8e",
-  "d": "2026-12-22"
- },
- "/nghe-nha-thiet-ke-designer-ref-18-01": {
-  "h": "f76367d0cbd5067c2c73e1b5c4a84d9b",
-  "d": "2026-12-22"
- },
- "/nghe-chuyen-vien-sang-tao-creative-specialist-ref-18-01": {
-  "h": "2897dfd4d15e1015cc1bf23490b3e50c",
-  "d": "2026-12-22"
- },
- "/nghe-giang-vien-nghe-thuat-arts-instructor-ref-18-01": {
-  "h": "40da7cc25cd3342499b389dc1d31468b",
-  "d": "2026-12-22"
- },
- "/nghe-nha-thiet-ke-designer-ref-18-02": {
-  "h": "dc1c20dae7dd598a39037151450eae15",
-  "d": "2026-12-22"
- },
- "/nghe-chuyen-vien-sang-tao-creative-specialist-ref-18-02": {
-  "h": "a35ca233ea81023223c389f178f22223",
-  "d": "2026-12-22"
- },
- "/nghe-giang-vien-nghe-thuat-arts-instructor-ref-18-02": {
-  "h": "8b07ad19a918e875ff82db5cde32f029",
-  "d": "2026-12-22"
- },
- "/nghe-chuyen-vien-doi-ngoai-international-relations-officer-ref-22-01": {
-  "h": "d4de0df05aabd7b486cce98d991b58f2",
-  "d": "2026-12-22"
- },
- "/nghe-bien-dich-vien-translator-ref-22-01": {
-  "h": "c889d26b00e8440368c9e69c0e34a74c",
-  "d": "2026-12-22"
- },
- "/nghe-chuyen-vien-ngon-ngu-language-specialist-ref-22-01": {
-  "h": "43e627267d6d73f44b9786a2f4f76652",
-  "d": "2026-12-22"
- },
- "/nghe-chuyen-vien-doi-ngoai-international-relations-officer-ref-22-02": {
-  "h": "aae4d1c84cc306b29ead575c30c2fdc5",
-  "d": "2026-12-22"
- },
- "/nghe-bien-dich-vien-translator-ref-22-02": {
-  "h": "5936ac4b1cdd6420300f0f4733f78dc0",
-  "d": "2026-12-22"
- },
- "/nghe-chuyen-vien-ngon-ngu-language-specialist-ref-22-02": {
-  "h": "4cbfb4a221da902f8607aba08df3bb8e",
-  "d": "2026-12-22"
- },
- "/nghe-phong-vien-hoac-bien-tap-vien-reporter-or-editor-ref-26-01": {
-  "h": "608a9f3dd7e30af24b47ee094bacb248",
-  "d": "2026-12-22"
- },
- "/nghe-nha-san-xuat-noi-dung-content-producer-ref-26-01": {
-  "h": "cd8e0b69acf1168050becb3a9df3fa02",
-  "d": "2026-12-22"
- },
- "/nghe-chuyen-vien-truyen-thong-communications-executive-ref-26-01": {
-  "h": "d3ae7801b15d2da663bdea289597583b",
-  "d": "2026-12-22"
- },
- "/nghe-phong-vien-hoac-bien-tap-vien-reporter-or-editor-ref-26-02": {
-  "h": "4c75d33232cf142cd964de1de6d9b525",
-  "d": "2026-12-22"
- },
- "/nghe-nha-san-xuat-noi-dung-content-producer-ref-26-02": {
-  "h": "b4039806ce6f2f06bb74d0069da09ad8",
-  "d": "2026-12-22"
- },
- "/nghe-chuyen-vien-truyen-thong-communications-executive-ref-26-02": {
-  "h": "f298bcbe3624d88990091ad9a784bd53",
-  "d": "2026-12-22"
- },
- "/nghe-chuyen-vien-phap-ly-legal-executive-ref-32-01": {
-  "h": "a0971f92866bb39136b21c710c3af93a",
-  "d": "2026-12-22"
- },
- "/nghe-tro-ly-luat-su-legal-assistant-ref-32-01": {
-  "h": "a35cdcc95d6c8828d1ff48a326c5f8ad",
-  "d": "2026-12-22"
- },
- "/nghe-chuyen-vien-tuan-thu-compliance-officer-ref-32-01": {
-  "h": "805bf28feb5bb2ba9439f9c8bb4a7286",
-  "d": "2026-12-22"
- },
- "/nghe-chuyen-vien-phap-ly-legal-executive-ref-32-02": {
-  "h": "471de1236d924287f0c9d73da3387acf",
-  "d": "2026-12-22"
- },
- "/nghe-tro-ly-luat-su-legal-assistant-ref-32-02": {
-  "h": "5f07cb3a52e7bebb71aaf9dfe6283ac1",
-  "d": "2026-12-22"
- },
- "/nghe-chuyen-vien-tuan-thu-compliance-officer-ref-32-02": {
-  "h": "79b3f4edfe7d8402107690ce37ae6019",
-  "d": "2026-12-22"
- },
- "/nghe-ky-thuat-vien-laboratory-technician-ref-34-01": {
-  "h": "b879c2cf12fc2b00a9c6fbf3a024bccc",
-  "d": "2026-12-22"
- },
- "/nghe-tro-ly-nghien-cuu-research-assistant-ref-34-01": {
-  "h": "d357c8b64a75551bc39f5ef8ed48ab34",
-  "d": "2026-12-22"
- },
- "/nghe-chuyen-vien-quy-trinh-process-specialist-ref-34-01": {
-  "h": "a1ebbf4f225151decda7763f9acf9846",
-  "d": "2026-12-22"
- },
- "/nghe-ky-thuat-vien-laboratory-technician-ref-34-02": {
-  "h": "3aafb81d55d877bad05acfa1b638f199",
-  "d": "2026-12-22"
- },
- "/nghe-tro-ly-nghien-cuu-research-assistant-ref-34-02": {
-  "h": "b039ae80f08754180d36b21323aa19da",
-  "d": "2026-12-22"
- },
- "/nghe-chuyen-vien-quy-trinh-process-specialist-ref-34-02": {
-  "h": "8d380d4e4dbf3a14921f94a8b38da11b",
-  "d": "2026-12-22"
- },
- "/nghe-ky-thuat-vien-laboratory-technician-ref-36-01": {
-  "h": "b2f5f77fa34cde030c1c7b15abf91c8c",
-  "d": "2026-12-22"
- },
- "/nghe-tro-ly-nghien-cuu-research-assistant-ref-36-01": {
-  "h": "2c0b1a6517d046a3e78794c536ddfab2",
-  "d": "2026-12-22"
- },
- "/nghe-chuyen-vien-phan-tich-analyst-ref-36-01": {
-  "h": "5f9ef0dbe997deed7f46c920c9cf7088",
-  "d": "2026-12-22"
- },
- "/nghe-ky-thuat-vien-laboratory-technician-ref-36-02": {
-  "h": "7fc9c8fd8c598741c376fb0a8a7cb5fc",
-  "d": "2026-12-22"
- },
- "/nghe-tro-ly-nghien-cuu-research-assistant-ref-36-02": {
-  "h": "7eb09acbadd0f6197751fb66d81914b6",
-  "d": "2026-12-22"
- },
- "/nghe-chuyen-vien-phan-tich-analyst-ref-36-02": {
-  "h": "a732f73bac08fb5fd0e4be3397e2212f",
-  "d": "2026-12-22"
- },
- "/nghe-chuyen-vien-phan-tich-analyst-ref-38-01": {
-  "h": "6b9bb7419e14efc5bf0d6d2d294414a6",
-  "d": "2026-12-22"
- },
- "/nghe-chuyen-vien-du-lieu-data-specialist-ref-38-01": {
-  "h": "32b5b830163ccd2dadcacb6f41adfb4c",
-  "d": "2026-12-22"
- },
- "/nghe-tro-ly-nghien-cuu-research-assistant-ref-38-01": {
-  "h": "5d6b378f3f3c053e5a65c181662b7b7e",
-  "d": "2026-12-22"
- },
- "/nghe-chuyen-vien-phan-tich-analyst-ref-38-02": {
-  "h": "2b2557565c4e759472e0964515d1f829",
-  "d": "2026-12-22"
- },
- "/nghe-chuyen-vien-du-lieu-data-specialist-ref-38-02": {
-  "h": "dabc9a3028e436e007b49bc0347253e3",
-  "d": "2026-12-22"
- },
- "/nghe-tro-ly-nghien-cuu-research-assistant-ref-38-02": {
-  "h": "f5278b39c5abb2765219acd6cb7c5716",
-  "d": "2026-12-22"
- },
- "/nghe-ky-thuat-vien-engineering-technician-ref-42-01": {
-  "h": "ec48dc9d06e4b5cb42ecbaafda237f9a",
-  "d": "2026-12-22"
- },
- "/nghe-ky-su-ung-dung-application-engineer-ref-42-01": {
-  "h": "b451e0e7404623959f6c6c3300de0d0e",
-  "d": "2026-12-22"
- },
- "/nghe-chuyen-vien-bao-tri-maintenance-specialist-ref-42-01": {
-  "h": "c600718d1f4a6a35dbaf3311043df36e",
-  "d": "2026-12-22"
- },
- "/nghe-ky-thuat-vien-engineering-technician-ref-42-02": {
-  "h": "d3e21ed389c61c58bc6619e639f87620",
-  "d": "2026-12-22"
- },
- "/nghe-ky-su-ung-dung-application-engineer-ref-42-02": {
-  "h": "012a014ef2105854c6a9ab43152ee657",
-  "d": "2026-12-22"
- },
- "/nghe-chuyen-vien-bao-tri-maintenance-specialist-ref-42-02": {
-  "h": "8f552839213f2a4ef0f40d09f014ee42",
-  "d": "2026-12-22"
- },
- "/nghe-ky-thuat-vien-san-xuat-production-technician-ref-46-01": {
-  "h": "18e17a20877945512a56d1ceaa6e249a",
-  "d": "2026-12-22"
- },
- "/nghe-chuyen-vien-chat-luong-quality-specialist-ref-46-01": {
-  "h": "f1a39c5d05be2a2ffa946f256813969d",
-  "d": "2026-12-22"
- },
- "/nghe-chuyen-vien-phat-trien-san-pham-product-developer-ref-46-01": {
-  "h": "4bd3dc3cd6212fc3b898365d79ced8c0",
-  "d": "2026-12-22"
- },
- "/nghe-ky-thuat-vien-san-xuat-production-technician-ref-46-02": {
-  "h": "03a427c190fe45e2616dde29300e4bd4",
-  "d": "2026-12-22"
- },
- "/nghe-chuyen-vien-chat-luong-quality-specialist-ref-46-02": {
-  "h": "55ee0ffdda179ade0718a8c127826035",
-  "d": "2026-12-22"
- },
- "/nghe-chuyen-vien-phat-trien-san-pham-product-developer-ref-46-02": {
-  "h": "7f56437d6e4dd590acb132da96eebc8f",
-  "d": "2026-12-22"
- },
- "/nghe-ky-thuat-vien-thu-y-veterinary-technician-ref-54-01": {
-  "h": "642193554854fb7fbf75051e2451fe02",
-  "d": "2026-12-22"
- },
- "/nghe-chuyen-vien-suc-khoe-vat-nuoi-animal-health-officer-ref-54-01": {
-  "h": "6b47bc45d8a7d4da5c1bfd16d531a016",
-  "d": "2026-12-22"
- },
- "/nghe-chuyen-vien-kiem-dich-animal-health-inspector-ref-54-01": {
-  "h": "61b81adf4a2996b54fc15111c609a896",
-  "d": "2026-12-22"
- },
- "/nghe-ky-thuat-vien-thu-y-veterinary-technician-ref-54-02": {
-  "h": "3e6aabf439949f313a068b08f22896a4",
-  "d": "2026-12-22"
- },
- "/nghe-chuyen-vien-suc-khoe-vat-nuoi-animal-health-officer-ref-54-02": {
-  "h": "352b5cfa5dafeae07e2de71995890c72",
-  "d": "2026-12-22"
- },
- "/nghe-chuyen-vien-kiem-dich-animal-health-inspector-ref-54-02": {
-  "h": "48ce511bf6ac9794921368a529b8bd24",
-  "d": "2026-12-22"
- },
- "/nghe-nhan-vien-cong-tac-xa-hoi-social-worker-ref-62-01": {
-  "h": "f32cc3db79d38e5bf8dcbb32494f2c27",
-  "d": "2026-12-22"
- },
- "/nghe-dieu-phoi-vien-du-an-project-coordinator-ref-62-01": {
-  "h": "334eb52a4cb8b926c0822e863623d377",
-  "d": "2026-12-22"
- },
- "/nghe-chuyen-vien-ho-tro-support-officer-ref-62-01": {
-  "h": "0a902310387d91be439f0c29acd00415",
-  "d": "2026-12-22"
- },
- "/nghe-nhan-vien-cong-tac-xa-hoi-social-worker-ref-62-02": {
-  "h": "90b8e12dc5fd7d99238ec1271815539e",
-  "d": "2026-12-22"
- },
- "/nghe-dieu-phoi-vien-du-an-project-coordinator-ref-62-02": {
-  "h": "c2e20f671e5d28aa75ad8d53049b7d5e",
-  "d": "2026-12-22"
- },
- "/nghe-chuyen-vien-ho-tro-support-officer-ref-62-02": {
-  "h": "a51f13bc91101be45a37f59cd8645c02",
-  "d": "2026-12-22"
- },
- "/nghe-dieu-phoi-vien-logistics-logistics-coordinator-ref-68-01": {
-  "h": "d2953ec2763f770791f237470d6589b1",
-  "d": "2026-12-22"
- },
- "/nghe-giam-sat-kho-warehouse-supervisor-ref-68-01": {
-  "h": "dda162e82db0b2217d8911f86cd57e9a",
-  "d": "2026-12-22"
- },
- "/nghe-dieu-phoi-van-tai-transport-dispatcher-ref-68-01": {
-  "h": "2c289ae93445e0389fec13ca4b2f9723",
-  "d": "2026-12-22"
- },
- "/nghe-dieu-phoi-vien-logistics-logistics-coordinator-ref-68-02": {
-  "h": "04fa6ed684aba287748c1fdb7f59748b",
-  "d": "2026-12-22"
- },
- "/nghe-giam-sat-kho-warehouse-supervisor-ref-68-02": {
-  "h": "5b1c076db9a476bffc641a6bf69da146",
-  "d": "2026-12-22"
- },
- "/nghe-dieu-phoi-van-tai-transport-dispatcher-ref-68-02": {
-  "h": "c4c384360525d7ba60386d468e6f1182",
-  "d": "2026-12-22"
- },
- "/nghe-chuyen-vien-moi-truong-environmental-officer-ref-72-01": {
-  "h": "2a423467fe57863019c9db76aae691e4",
-  "d": "2026-12-22"
- },
- "/nghe-chuyen-vien-danh-gia-environmental-consultant-ref-72-01": {
-  "h": "4c09b568eea01a888e795e78b6ab795e",
-  "d": "2026-12-22"
- },
- "/nghe-chuyen-vien-tuan-thu-moi-truong-compliance-specialist-ref-72-01": {
-  "h": "164550e3f7e43cd6728612bab44bf095",
-  "d": "2026-12-22"
- },
- "/nghe-chuyen-vien-moi-truong-environmental-officer-ref-72-02": {
-  "h": "69301e6906fc410db00c43526407c763",
-  "d": "2026-12-22"
- },
- "/nghe-chuyen-vien-danh-gia-environmental-consultant-ref-72-02": {
-  "h": "f0d647460b120d9012f0c313c27ec0c6",
-  "d": "2026-12-22"
- },
- "/nghe-chuyen-vien-tuan-thu-moi-truong-compliance-specialist-ref-72-02": {
-  "h": "0ff2d1bca1ec479ab9acf0cd423aef6d",
-  "d": "2026-12-22"
- },
- "/nghe-chuyen-vien-hanh-chinh-administration-officer-ref-76-01": {
-  "h": "5df86a1356d78224c3826b0c2875a475",
-  "d": "2026-12-22"
- },
- "/nghe-chuyen-vien-hau-can-logistics-officer-ref-76-01": {
-  "h": "261875496ca06c489ac16c450146ac9b",
-  "d": "2026-12-22"
- },
- "/nghe-dieu-phoi-vien-an-toan-safety-coordinator-ref-76-01": {
-  "h": "dfbe82db3d472e9c8bbc64bd3d0bdbde",
-  "d": "2026-12-22"
- },
- "/nghe-chuyen-vien-hanh-chinh-administration-officer-ref-76-02": {
-  "h": "d61fa5a7611deb91f241a97551fa6237",
-  "d": "2026-12-22"
- },
- "/nghe-chuyen-vien-hau-can-logistics-officer-ref-76-02": {
-  "h": "72fa886c2bdca1c893616cc0dc909677",
-  "d": "2026-12-22"
- },
- "/nghe-dieu-phoi-vien-an-toan-safety-coordinator-ref-76-02": {
-  "h": "8bfd3ad13d8cdf7a9a305e0b9a436716",
-  "d": "2026-12-22"
- },
- "/nghe-tro-ly-nghien-cuu-research-assistant-ref-78-01": {
-  "h": "41d683349634a646e370ef1f6fff8250",
-  "d": "2026-12-22"
- },
- "/nghe-chuyen-vien-phan-tich-policy-analyst-ref-78-01": {
-  "h": "ff20293ccbe61f31f7a11d7492fcb115",
-  "d": "2026-12-22"
- },
- "/nghe-dieu-phoi-vien-nghien-cuu-research-coordinator-ref-78-01": {
-  "h": "45dfafcab18b115cb8beb21a99a3c410",
-  "d": "2026-12-22"
- },
- "/nghe-tro-ly-nghien-cuu-research-assistant-ref-78-02": {
-  "h": "961d04b7f266bc7290a10176b0204567",
-  "d": "2026-12-22"
- },
- "/nghe-chuyen-vien-phan-tich-policy-analyst-ref-78-02": {
-  "h": "1229c8681c996fee7f8106eace79c4c6",
-  "d": "2026-12-22"
- },
- "/nghe-dieu-phoi-vien-nghien-cuu-research-coordinator-ref-78-02": {
-  "h": "047b474b6f3811c4cf1dbda95718988a",
-  "d": "2026-12-22"
- },
- "/nghe-dieu-phoi-vien-van-hanh-operations-coordinator-ref-80-01": {
-  "h": "4d23e27603195e2c9aee607916ba8f60",
-  "d": "2026-12-22"
- },
- "/nghe-chuyen-vien-trai-nghiem-khach-hang-cx-specialist-ref-80-01": {
-  "h": "8acaa8833afef489a17bfeadb8c82cbc",
-  "d": "2026-12-22"
- },
- "/nghe-quan-ly-dich-vu-service-manager-ref-80-01": {
-  "h": "856b37c5f51f743f22686357d6b74cf1",
-  "d": "2026-12-22"
- },
- "/nghe-dieu-phoi-vien-van-hanh-operations-coordinator-ref-80-02": {
-  "h": "e1afa565a029ae6c950d9f4494956934",
-  "d": "2026-12-22"
- },
- "/nghe-chuyen-vien-trai-nghiem-khach-hang-cx-specialist-ref-80-02": {
-  "h": "1365ce2ddc409ca2611c84d10bc3914b",
-  "d": "2026-12-22"
- },
- "/nghe-quan-ly-dich-vu-service-manager-ref-80-02": {
-  "h": "ce014ceab6971b539cd25a62db28f4fb",
-  "d": "2026-12-22"
+  "h": "3f823714632f0aab74e722cef5d02401",
+  "d": "2026-12-31"
+ },
+ "/hoc-thu-tieng-anh-giao-tiep-cho-nguoi-di-lam": {
+  "h": "e1754a50320a67ff3e9fe44cc74983ce",
+  "d": "2026-12-31"
+ },
+ "/thu-vien-tieng-anh-giao-tiep-cho-nguoi-di-lam": {
+  "h": "5d76035f3670f7591a76ae7eb2f3faee",
+  "d": "2026-12-31"
+ },
+ "/nghe-nghiep-tieng-anh-giao-tiep-cho-nguoi-di-lam": {
+  "h": "0bc3f906a836267ab71761658eb86eff",
+  "d": "2026-12-31"
+ },
+ "/tu-dien-tieng-anh-giao-tiep-cho-nguoi-di-lam": {
+  "h": "18ee1e83522e9804a7463a9e0f3cc37b",
+  "d": "2026-12-31"
+ },
+ "/ky-nang-tieng-anh-giao-tiep-cho-nguoi-di-lam": {
+  "h": "42d2758e573535f8862d6279bccd5dec",
+  "d": "2026-12-31"
+ },
+ "/giang-vien-tieng-anh-giao-tiep-cho-nguoi-di-lam": {
+  "h": "3d758a098dd05059f377efbb9eb34d7e",
+  "d": "2026-12-31"
+ },
+ "/gioi-thieu-tieng-anh-giao-tiep-cho-nguoi-di-lam": {
+  "h": "0cd18df82cb821a2d354b038c9072faa",
+  "d": "2026-12-31"
+ },
+ "/lien-he-tieng-anh-giao-tiep-cho-nguoi-di-lam": {
+  "h": "d6c6a4c59ea995dec211456b76ed390d",
+  "d": "2026-12-31"
+ },
+ "/lop-hoc-tieng-anh-giao-tiep-cho-nguoi-di-lam": {
+  "h": "3198c2d4a448b1728008cda51357b618",
+  "d": "2026-12-31"
+ },
+ "/nganh-quan-tri-kinh-doanh-tieng-anh-giao-tiep-cho-nguoi-di-lam": {
+  "h": "f2c62222e54afd4d98a01de72eee6bc8",
+  "d": "2026-12-31"
+ },
+ "/nganh-ky-thuat-phan-mem-tieng-anh-giao-tiep-cho-nguoi-di-lam": {
+  "h": "2a3ca007606da79cd87565faa071c126",
+  "d": "2026-12-31"
+ },
+ "/nganh-ke-toan-tieng-anh-giao-tiep-cho-nguoi-di-lam": {
+  "h": "711d06169b11a51753c9def5a451c2a6",
+  "d": "2026-12-31"
+ },
+ "/nganh-y-khoa-tieng-anh-giao-tiep-cho-nguoi-di-lam": {
+  "h": "c4e8300af86dc65b7e70b265a22bf28f",
+  "d": "2026-12-31"
+ },
+ "/nganh-quan-tri-khach-san-tieng-anh-giao-tiep-cho-nguoi-di-lam": {
+  "h": "803b209baf7cb48391ee8c4c356b6081",
+  "d": "2026-12-31"
+ },
+ "/nganh-cong-nghe-thong-tin-tieng-anh-giao-tiep-cho-nguoi-di-lam": {
+  "h": "47ceffe4e4b62bb45b706b421cba358b",
+  "d": "2026-12-31"
+ },
+ "/nganh-tai-chinh-ngan-hang-tieng-anh-giao-tiep-cho-nguoi-di-lam": {
+  "h": "9c62ec8c1f454e5c85b9641d0fde08b0",
+  "d": "2026-12-31"
+ },
+ "/nganh-marketing-tieng-anh-giao-tiep-cho-nguoi-di-lam": {
+  "h": "a724afbd9ef2654bdb9a552eeaf3ef17",
+  "d": "2026-12-31"
+ },
+ "/nganh-ky-thuat-dien-tieng-anh-giao-tiep-cho-nguoi-di-lam": {
+  "h": "b0fb6a9032fed1c42fcff44cf57d8c76",
+  "d": "2026-12-31"
+ },
+ "/nganh-kien-truc-tieng-anh-giao-tiep-cho-nguoi-di-lam": {
+  "h": "1d38037037f92dab4e171cc978e1a3de",
+  "d": "2026-12-31"
+ },
+ "/nganh-ky-thuat-hoa-hoc-tieng-anh-giao-tiep-cho-nguoi-di-lam": {
+  "h": "4e7e8dfea17046f2d19392f1440661f7",
+  "d": "2026-12-31"
+ },
+ "/nganh-nong-nghiep-tieng-anh-giao-tiep-cho-nguoi-di-lam": {
+  "h": "f688b79c2c18a836b9907ae75a1782a9",
+  "d": "2026-12-31"
+ },
+ "/nganh-ky-thuat-co-khi-tieng-anh-giao-tiep-cho-nguoi-di-lam": {
+  "h": "19f24d4d697a3a45772671596f66ff2d",
+  "d": "2026-12-31"
+ },
+ "/nganh-su-pham-tieng-anh-tieng-anh-giao-tiep-cho-nguoi-di-lam": {
+  "h": "a64875e8423a1b8bf81234d193d0463a",
+  "d": "2026-12-31"
+ },
+ "/nganh-giao-duc-mam-non-tieng-anh-giao-tiep-cho-nguoi-di-lam": {
+  "h": "0715c317f525dcd3db401fa5d57aa0c6",
+  "d": "2026-12-31"
+ },
+ "/nganh-thiet-ke-do-hoa-tieng-anh-giao-tiep-cho-nguoi-di-lam": {
+  "h": "dd7a9d8b77b9f9d44c0ab9c595760f32",
+  "d": "2026-12-31"
+ },
+ "/nganh-am-nhac-tieng-anh-giao-tiep-cho-nguoi-di-lam": {
+  "h": "52b2c66fb0c5ac38fa207976f8ab8479",
+  "d": "2026-12-31"
+ },
+ "/nganh-ngon-ngu-anh-tieng-anh-giao-tiep-cho-nguoi-di-lam": {
+  "h": "ff8bd37e0feb1652fb507d8b0bdfe4ac",
+  "d": "2026-12-31"
+ },
+ "/nganh-quan-he-quoc-te-tieng-anh-giao-tiep-cho-nguoi-di-lam": {
+  "h": "44b185375cd4100e05a98c49d7d7e677",
+  "d": "2026-12-31"
+ },
+ "/nganh-bao-chi-tieng-anh-giao-tiep-cho-nguoi-di-lam": {
+  "h": "c49e02ae4f4fca213f129a94956811eb",
+  "d": "2026-12-31"
+ },
+ "/nganh-truyen-thong-da-phuong-tien-tieng-anh-giao-tiep-cho-nguoi-di-lam": {
+  "h": "d6c5cb1f0750c09af2b51658f9eeb029",
+  "d": "2026-12-31"
+ },
+ "/nganh-luat-kinh-te-tieng-anh-giao-tiep-cho-nguoi-di-lam": {
+  "h": "7b309858712b90f41ff8439f595b1345",
+  "d": "2026-12-31"
+ },
+ "/nganh-luat-dan-su-tieng-anh-giao-tiep-cho-nguoi-di-lam": {
+  "h": "edfd0053e11b80a46274e6a8c9dedf64",
+  "d": "2026-12-31"
+ },
+ "/nganh-cong-nghe-sinh-hoc-tieng-anh-giao-tiep-cho-nguoi-di-lam": {
+  "h": "8a7f2a6e079825be19c1f656b3d72fd8",
+  "d": "2026-12-31"
+ },
+ "/nganh-sinh-hoc-tieng-anh-giao-tiep-cho-nguoi-di-lam": {
+  "h": "4845ae05dd0efa80cdb0b2aa2c5e3228",
+  "d": "2026-12-31"
+ },
+ "/nganh-hoa-hoc-tieng-anh-giao-tiep-cho-nguoi-di-lam": {
+  "h": "74c0117ec53f643c2e85c48bce1fc6b2",
+  "d": "2026-12-31"
+ },
+ "/nganh-vat-ly-tieng-anh-giao-tiep-cho-nguoi-di-lam": {
+  "h": "d5f10ea4b67ed80451d04bebf0174bd0",
+  "d": "2026-12-31"
+ },
+ "/nganh-toan-hoc-ung-dung-tieng-anh-giao-tiep-cho-nguoi-di-lam": {
+  "h": "55d928de5d76c274c6b028b215e6cc8c",
+  "d": "2026-12-31"
+ },
+ "/nganh-thong-ke-va-phan-tich-du-lieu-tieng-anh-giao-tiep-cho-nguoi-di-lam": {
+  "h": "a16420cc516e00a84d677b3757a7dc08",
+  "d": "2026-12-31"
+ },
+ "/nganh-cong-nghe-ky-thuat-co-dien-tu-tieng-anh-giao-tiep-cho-nguoi-di-lam": {
+  "h": "02a08ce0b9a664619c87b0208a22cfd1",
+  "d": "2026-12-31"
+ },
+ "/nganh-cong-nghe-ky-thuat-o-to-tieng-anh-giao-tiep-cho-nguoi-di-lam": {
+  "h": "1db5ccecb1e44ced5deb588cd519c646",
+  "d": "2026-12-31"
+ },
+ "/nganh-cong-nghe-thuc-pham-tieng-anh-giao-tiep-cho-nguoi-di-lam": {
+  "h": "62e92398b2cafb4286b2d0a35f0d53a2",
+  "d": "2026-12-31"
+ },
+ "/nganh-cong-nghe-det-may-tieng-anh-giao-tiep-cho-nguoi-di-lam": {
+  "h": "d4cf06830fbb9c6fb536dd8573990e97",
+  "d": "2026-12-31"
+ },
+ "/nganh-thu-y-tieng-anh-giao-tiep-cho-nguoi-di-lam": {
+  "h": "faf7d16c12c59b8602301fe16d58928b",
+  "d": "2026-12-31"
+ },
+ "/nganh-chan-nuoi-tieng-anh-giao-tiep-cho-nguoi-di-lam": {
+  "h": "beae619ed7ca848baa2b972b2e7e10a2",
+  "d": "2026-12-31"
+ },
+ "/nganh-cong-tac-xa-hoi-tieng-anh-giao-tiep-cho-nguoi-di-lam": {
+  "h": "6cc53ed8aa4f89fb63534ddbf8b76de6",
+  "d": "2026-12-31"
+ },
+ "/nganh-phat-trien-cong-dong-tieng-anh-giao-tiep-cho-nguoi-di-lam": {
+  "h": "bb03f826686aa231706e5a2f3ad9d185",
+  "d": "2026-12-31"
+ },
+ "/nganh-logistics-va-quan-ly-chuoi-cung-ung-tieng-anh-giao-tiep-cho-nguoi-di-lam": {
+  "h": "9fbf904f6c8b5819436c57fcc19ec313",
+  "d": "2026-12-31"
+ },
+ "/nganh-khai-thac-van-tai-tieng-anh-giao-tiep-cho-nguoi-di-lam": {
+  "h": "5f6e61b4141eed325312d7d1f9d2f544",
+  "d": "2026-12-31"
+ },
+ "/nganh-khoa-hoc-moi-truong-tieng-anh-giao-tiep-cho-nguoi-di-lam": {
+  "h": "1b38f9626da6917e0479b4faafb1c9fc",
+  "d": "2026-12-31"
+ },
+ "/nganh-quan-ly-tai-nguyen-va-moi-truong-tieng-anh-giao-tiep-cho-nguoi-di-lam": {
+  "h": "94af21e305a11ca0b36427b2a272ff79",
+  "d": "2026-12-31"
+ },
+ "/nganh-quan-ly-nha-nuoc-ve-an-ninh-trat-tu-tieng-anh-giao-tiep-cho-nguoi-di-lam": {
+  "h": "1ffbc4d4f685c1d8592f068fa4857627",
+  "d": "2026-12-31"
+ },
+ "/nganh-quan-ly-quoc-phong-va-an-ninh-tieng-anh-giao-tiep-cho-nguoi-di-lam": {
+  "h": "7acbf066ea7a152bb69603b0ae52daa0",
+  "d": "2026-12-31"
+ },
+ "/nganh-tam-ly-hoc-tieng-anh-giao-tiep-cho-nguoi-di-lam": {
+  "h": "0a5a292cfc718fc56c8e17337fdc6356",
+  "d": "2026-12-31"
+ },
+ "/nganh-xa-hoi-hoc-tieng-anh-giao-tiep-cho-nguoi-di-lam": {
+  "h": "d6e6461a380c73bd8d8ffb0adfd3074e",
+  "d": "2026-12-31"
+ },
+ "/nganh-quan-tri-dich-vu-tieng-anh-giao-tiep-cho-nguoi-di-lam": {
+  "h": "e658ab2e01842206340f8e1c8e82cb08",
+  "d": "2026-12-31"
+ },
+ "/nganh-quan-tri-ban-le-tieng-anh-giao-tiep-cho-nguoi-di-lam": {
+  "h": "047c8e07fd655f8d356bc8c018e6ff6c",
+  "d": "2026-12-31"
+ },
+ "/linh-vuc-khoa-hoc-giao-duc-va-dao-tao-giao-vien-tieng-anh-giao-tiep-cho-nguoi-di-lam": {
+  "h": "c89ba60725411d17ef3666cd6efdcfbc",
+  "d": "2026-12-31"
+ },
+ "/linh-vuc-nghe-thuat-tieng-anh-giao-tiep-cho-nguoi-di-lam": {
+  "h": "8825f9884a30a0ebc608603de75e8978",
+  "d": "2026-12-31"
+ },
+ "/linh-vuc-nhan-van-tieng-anh-giao-tiep-cho-nguoi-di-lam": {
+  "h": "95eed1566259e41d6bab4e022bfcbcd8",
+  "d": "2026-12-31"
+ },
+ "/linh-vuc-bao-chi-va-thong-tin-tieng-anh-giao-tiep-cho-nguoi-di-lam": {
+  "h": "2cea5603222c10c09542a8b5a85358d3",
+  "d": "2026-12-31"
+ },
+ "/linh-vuc-kinh-doanh-va-quan-ly-tieng-anh-giao-tiep-cho-nguoi-di-lam": {
+  "h": "c8ecc238a949c4832037517b823730e9",
+  "d": "2026-12-31"
+ },
+ "/linh-vuc-phap-luat-tieng-anh-giao-tiep-cho-nguoi-di-lam": {
+  "h": "610021d9f548f1fb52cd30ca13adb069",
+  "d": "2026-12-31"
+ },
+ "/linh-vuc-khoa-hoc-su-song-tieng-anh-giao-tiep-cho-nguoi-di-lam": {
+  "h": "f4538a674a97c18f9060b3b5671be5d8",
+  "d": "2026-12-31"
+ },
+ "/linh-vuc-khoa-hoc-tu-nhien-tieng-anh-giao-tiep-cho-nguoi-di-lam": {
+  "h": "13a1ded75d6b56a57ee294a454c74faf",
+  "d": "2026-12-31"
+ },
+ "/linh-vuc-toan-va-thong-ke-tieng-anh-giao-tiep-cho-nguoi-di-lam": {
+  "h": "0f23665ceebd3e0f94e5938d583d3bd7",
+  "d": "2026-12-31"
+ },
+ "/linh-vuc-may-tinh-va-cong-nghe-thong-tin-tieng-anh-giao-tiep-cho-nguoi-di-lam": {
+  "h": "f02cdb091eac8ce5a1ab7606d574b60f",
+  "d": "2026-12-31"
+ },
+ "/linh-vuc-cong-nghe-ky-thuat-tieng-anh-giao-tiep-cho-nguoi-di-lam": {
+  "h": "8f99ce18ff972ab6503e9ba51accd32d",
+  "d": "2026-12-31"
+ },
+ "/linh-vuc-ky-thuat-tieng-anh-giao-tiep-cho-nguoi-di-lam": {
+  "h": "91721caa72c2649c21f052448b4104b8",
+  "d": "2026-12-31"
+ },
+ "/linh-vuc-san-xuat-va-che-bien-tieng-anh-giao-tiep-cho-nguoi-di-lam": {
+  "h": "0243ebaa71b2d94e841ff6b65c181f1a",
+  "d": "2026-12-31"
+ },
+ "/linh-vuc-kien-truc-va-xay-dung-tieng-anh-giao-tiep-cho-nguoi-di-lam": {
+  "h": "82c887aa73f1f6dba970f92612090ce1",
+  "d": "2026-12-31"
+ },
+ "/linh-vuc-nong-lam-nghiep-va-thuy-san-tieng-anh-giao-tiep-cho-nguoi-di-lam": {
+  "h": "7cd577a02e8efcb5dd3bd0a931fc08da",
+  "d": "2026-12-31"
+ },
+ "/linh-vuc-thu-y-tieng-anh-giao-tiep-cho-nguoi-di-lam": {
+  "h": "1d8a592c65d03caaea3eb6ddd2b30ecd",
+  "d": "2026-12-31"
+ },
+ "/linh-vuc-suc-khoe-tieng-anh-giao-tiep-cho-nguoi-di-lam": {
+  "h": "2bdf74bb493df723868f0d333a3c0141",
+  "d": "2026-12-31"
+ },
+ "/linh-vuc-dich-vu-xa-hoi-tieng-anh-giao-tiep-cho-nguoi-di-lam": {
+  "h": "1b8de7e12455ace295a6fdabdb3e36e1",
+  "d": "2026-12-31"
+ },
+ "/linh-vuc-du-lich-khach-san-the-thao-va-dich-vu-ca-nhan-tieng-anh-giao-tiep-cho-nguoi-di-lam": {
+  "h": "55add82bf15af24d0d6bf815279498d5",
+  "d": "2026-12-31"
+ },
+ "/linh-vuc-dich-vu-van-tai-tieng-anh-giao-tiep-cho-nguoi-di-lam": {
+  "h": "b9ff571ad8915b9cb154ef20e1b993f8",
+  "d": "2026-12-31"
+ },
+ "/linh-vuc-moi-truong-va-bao-ve-moi-truong-tieng-anh-giao-tiep-cho-nguoi-di-lam": {
+  "h": "a14890319c930e0941fed262879cc334",
+  "d": "2026-12-31"
+ },
+ "/linh-vuc-an-ninh-quoc-phong-tieng-anh-giao-tiep-cho-nguoi-di-lam": {
+  "h": "167c50ac6f398562576079590bcb4bf1",
+  "d": "2026-12-31"
+ },
+ "/linh-vuc-khoa-hoc-xa-hoi-va-hanh-vi-tieng-anh-giao-tiep-cho-nguoi-di-lam": {
+  "h": "4a10ee32635668867d9d6c46ca364510",
+  "d": "2026-12-31"
+ },
+ "/linh-vuc-dich-vu-tieng-anh-giao-tiep-cho-nguoi-di-lam": {
+  "h": "fe9196b063c3ade4b699d73e0a487cf8",
+  "d": "2026-12-31"
+ },
+ "/nghe-chuyen-vien-nhan-su-hr-specialist-tieng-anh-giao-tiep-cho-nguoi-di-lam": {
+  "h": "f41d2ec09db15afb09b7a0bcba4f675f",
+  "d": "2026-12-31"
+ },
+ "/nghe-truong-phong-kinh-doanh-sales-manager-tieng-anh-giao-tiep-cho-nguoi-di-lam": {
+  "h": "726df598b98f6cb1a99e98e71c4e4b0b",
+  "d": "2026-12-31"
+ },
+ "/nghe-chuyen-vien-phat-trien-kinh-doanh-business-development-executive-tieng-anh-giao-tiep-cho-nguoi-di-lam": {
+  "h": "cec5eeaa87d00d01c9412e798c8ddba7",
+  "d": "2026-12-31"
+ },
+ "/nghe-quan-ly-van-hanh-operations-manager-tieng-anh-giao-tiep-cho-nguoi-di-lam": {
+  "h": "e9d02634423f4d4205a7b461fc1fab16",
+  "d": "2026-12-31"
+ },
+ "/nghe-ky-su-phan-mem-software-engineer-tieng-anh-giao-tiep-cho-nguoi-di-lam": {
+  "h": "adc2e8d54253fd0ff2a22698db0d5645",
+  "d": "2026-12-31"
+ },
+ "/nghe-ky-su-kiem-thu-qa-engineer-tieng-anh-giao-tiep-cho-nguoi-di-lam": {
+  "h": "719144360b87682f4ccaaf0af70a440b",
+  "d": "2026-12-31"
+ },
+ "/nghe-ky-su-devops-devops-engineer-tieng-anh-giao-tiep-cho-nguoi-di-lam": {
+  "h": "41a4012c55d4866529e38a3b9595b505",
+  "d": "2026-12-31"
+ },
+ "/nghe-quan-ly-san-pham-product-manager-tieng-anh-giao-tiep-cho-nguoi-di-lam": {
+  "h": "ab184ee049469bab7b04f66d99c3aaab",
+  "d": "2026-12-31"
+ },
+ "/nghe-ke-toan-vien-accountant-tieng-anh-giao-tiep-cho-nguoi-di-lam": {
+  "h": "2d8b79b85ef2598b7d9c68691c9eaed3",
+  "d": "2026-12-31"
+ },
+ "/nghe-chuyen-vien-phan-tich-tai-chinh-financial-analyst-tieng-anh-giao-tiep-cho-nguoi-di-lam": {
+  "h": "24aa7d7919ed0600a50aed54bfc66c83",
+  "d": "2026-12-31"
+ },
+ "/nghe-kiem-toan-vien-noi-bo-internal-auditor-tieng-anh-giao-tiep-cho-nguoi-di-lam": {
+  "h": "78234953434a1688bce8d0c24d229c97",
+  "d": "2026-12-31"
+ },
+ "/nghe-bac-si-da-khoa-general-practitioner-tieng-anh-giao-tiep-cho-nguoi-di-lam": {
+  "h": "a96834e400b054edad47118a56457a5c",
+  "d": "2026-12-31"
+ },
+ "/nghe-bac-si-noi-khoa-internist-tieng-anh-giao-tiep-cho-nguoi-di-lam": {
+  "h": "dae05cc5824e35eea25d2a6a948e533b",
+  "d": "2026-12-31"
+ },
+ "/nghe-giam-sat-le-tan-front-office-supervisor-tieng-anh-giao-tiep-cho-nguoi-di-lam": {
+  "h": "05edecec5a728d390a42da57705e308f",
+  "d": "2026-12-31"
+ },
+ "/nghe-quan-ly-buong-phong-housekeeping-manager-tieng-anh-giao-tiep-cho-nguoi-di-lam": {
+  "h": "117e6b21c0603a3160a06e698ecd10ba",
+  "d": "2026-12-31"
+ },
+ "/nghe-it-support-specialist-tieng-anh-giao-tiep-cho-nguoi-di-lam": {
+  "h": "aaaa1399371c83bd962b54ab04c29367",
+  "d": "2026-12-31"
+ },
+ "/nghe-systems-administrator-tieng-anh-giao-tiep-cho-nguoi-di-lam": {
+  "h": "eded1a8b256d51fd908230d260e90bdb",
+  "d": "2026-12-31"
+ },
+ "/nghe-application-developer-tieng-anh-giao-tiep-cho-nguoi-di-lam": {
+  "h": "1d35a963971a767841309e94788b9b23",
+  "d": "2026-12-31"
+ },
+ "/nghe-financial-analyst-tieng-anh-giao-tiep-cho-nguoi-di-lam": {
+  "h": "ca4478faccde22ec68abd7d28cd2ada3",
+  "d": "2026-12-31"
+ },
+ "/nghe-relationship-manager-tieng-anh-giao-tiep-cho-nguoi-di-lam": {
+  "h": "6781c03b19f73d6e759d017f670561b4",
+  "d": "2026-12-31"
+ },
+ "/nghe-risk-officer-tieng-anh-giao-tiep-cho-nguoi-di-lam": {
+  "h": "a9d826e5be0af2ebc7d8ae903f6d2360",
+  "d": "2026-12-31"
+ },
+ "/nghe-digital-marketing-executive-tieng-anh-giao-tiep-cho-nguoi-di-lam": {
+  "h": "6c77ef5c9e81860a287a7132cdf9738d",
+  "d": "2026-12-31"
+ },
+ "/nghe-brand-manager-tieng-anh-giao-tiep-cho-nguoi-di-lam": {
+  "h": "bd8d252e6ca65a694a296e2b1b71a69b",
+  "d": "2026-12-31"
+ },
+ "/nghe-market-researcher-tieng-anh-giao-tiep-cho-nguoi-di-lam": {
+  "h": "d84aebd57f11fe62d210f66b62ddd72d",
+  "d": "2026-12-31"
+ },
+ "/nghe-electrical-engineer-tieng-anh-giao-tiep-cho-nguoi-di-lam": {
+  "h": "b6fdb1e724c5bc3a2e1a526d58e5b8bc",
+  "d": "2026-12-31"
+ },
+ "/nghe-maintenance-engineer-tieng-anh-giao-tiep-cho-nguoi-di-lam": {
+  "h": "f731866ede339f756c900bdc2a8e8770",
+  "d": "2026-12-31"
+ },
+ "/nghe-control-engineer-tieng-anh-giao-tiep-cho-nguoi-di-lam": {
+  "h": "9e3d280cf065697423f7d1dc11e037f1",
+  "d": "2026-12-31"
+ },
+ "/nghe-architect-tieng-anh-giao-tiep-cho-nguoi-di-lam": {
+  "h": "809527386357e395d6ee6787b65410a5",
+  "d": "2026-12-31"
+ },
+ "/nghe-design-coordinator-tieng-anh-giao-tiep-cho-nguoi-di-lam": {
+  "h": "f49830b4c68076e395838681ee75e796",
+  "d": "2026-12-31"
+ },
+ "/nghe-bim-modeler-tieng-anh-giao-tiep-cho-nguoi-di-lam": {
+  "h": "9f3b32484944d3947cb3ac48aa121a2e",
+  "d": "2026-12-31"
+ },
+ "/nghe-process-engineer-tieng-anh-giao-tiep-cho-nguoi-di-lam": {
+  "h": "983f73707c2040882389be459160a180",
+  "d": "2026-12-31"
+ },
+ "/nghe-production-engineer-tieng-anh-giao-tiep-cho-nguoi-di-lam": {
+  "h": "c1e247c6ab0b922c3046007b208ca224",
+  "d": "2026-12-31"
+ },
+ "/nghe-hse-engineer-tieng-anh-giao-tiep-cho-nguoi-di-lam": {
+  "h": "d115da7f5abb5d04a32d6f02f3f02730",
+  "d": "2026-12-31"
+ },
+ "/nghe-agronomist-tieng-anh-giao-tiep-cho-nguoi-di-lam": {
+  "h": "36e90955cbf4704989e58e3b16905828",
+  "d": "2026-12-31"
+ },
+ "/nghe-farm-manager-tieng-anh-giao-tiep-cho-nguoi-di-lam": {
+  "h": "4d1e3b68b5d3357b8ff79c54b48ec1e0",
+  "d": "2026-12-31"
+ },
+ "/nghe-crop-specialist-tieng-anh-giao-tiep-cho-nguoi-di-lam": {
+  "h": "fc62653993634cd0369f1b7cf2a887a6",
+  "d": "2026-12-31"
+ },
+ "/nghe-mechanical-engineer-tieng-anh-giao-tiep-cho-nguoi-di-lam": {
+  "h": "87c90bd1812b714af2b160ee171f1269",
+  "d": "2026-12-31"
+ },
+ "/nghe-maintenance-supervisor-tieng-anh-giao-tiep-cho-nguoi-di-lam": {
+  "h": "4d8e82fcb3b547ebacf3c47d93ec3116",
+  "d": "2026-12-31"
+ },
+ "/nghe-cad-designer-tieng-anh-giao-tiep-cho-nguoi-di-lam": {
+  "h": "327cdcb027be33f42b3a30572bc79fad",
+  "d": "2026-12-31"
+ },
+ "/nghe-chuyen-vien-hoc-thuat-academic-officer-tieng-anh-giao-tiep-cho-nguoi-di-lam": {
+  "h": "e5c3f17c6fd905f0e62097b5979632e9",
+  "d": "2026-12-31"
+ },
+ "/nghe-giao-vien-teacher-tieng-anh-giao-tiep-cho-nguoi-di-lam": {
+  "h": "5f10a3935992dcf4ea33969ef67d05b6",
+  "d": "2026-12-31"
+ },
+ "/nghe-dieu-phoi-chuong-trinh-programme-coordinator-tieng-anh-giao-tiep-cho-nguoi-di-lam": {
+  "h": "d29451f878975ce0ddcc91d70e4f17ae",
+  "d": "2026-12-31"
+ },
+ "/nghe-nha-thiet-ke-designer-tieng-anh-giao-tiep-cho-nguoi-di-lam": {
+  "h": "319c19f1930d9ae9e47b9271dcdf2276",
+  "d": "2026-12-31"
+ },
+ "/nghe-chuyen-vien-sang-tao-creative-specialist-tieng-anh-giao-tiep-cho-nguoi-di-lam": {
+  "h": "a37fe08c56fb01fd9a431a77f67ddbe1",
+  "d": "2026-12-31"
+ },
+ "/nghe-giang-vien-nghe-thuat-arts-instructor-tieng-anh-giao-tiep-cho-nguoi-di-lam": {
+  "h": "78a962b3f24cdf04b33822ecb57122c6",
+  "d": "2026-12-31"
+ },
+ "/nghe-chuyen-vien-doi-ngoai-international-relations-officer-tieng-anh-giao-tiep-cho-nguoi-di-lam": {
+  "h": "10f588466a2bc0a29f12dafe4e0c3065",
+  "d": "2026-12-31"
+ },
+ "/nghe-bien-dich-vien-translator-tieng-anh-giao-tiep-cho-nguoi-di-lam": {
+  "h": "c04ca9ecf2e8ef2472c866cd30b0127f",
+  "d": "2026-12-31"
+ },
+ "/nghe-chuyen-vien-ngon-ngu-language-specialist-tieng-anh-giao-tiep-cho-nguoi-di-lam": {
+  "h": "98e0f6e19c94dac4a381c10d07577afc",
+  "d": "2026-12-31"
+ },
+ "/nghe-phong-vien-hoac-bien-tap-vien-reporter-or-editor-tieng-anh-giao-tiep-cho-nguoi-di-lam": {
+  "h": "5ee7400c45a5d28340d51a65e8231f88",
+  "d": "2026-12-31"
+ },
+ "/nghe-nha-san-xuat-noi-dung-content-producer-tieng-anh-giao-tiep-cho-nguoi-di-lam": {
+  "h": "7fd3e7024fb1d715fa16c6fa7e103406",
+  "d": "2026-12-31"
+ },
+ "/nghe-chuyen-vien-truyen-thong-communications-executive-tieng-anh-giao-tiep-cho-nguoi-di-lam": {
+  "h": "76815a4e7439fdf38dfc74f5ba5e1d6a",
+  "d": "2026-12-31"
+ },
+ "/nghe-chuyen-vien-phap-ly-legal-executive-tieng-anh-giao-tiep-cho-nguoi-di-lam": {
+  "h": "8e11550c012b1c11d7fe9521d9578a05",
+  "d": "2026-12-31"
+ },
+ "/nghe-tro-ly-luat-su-legal-assistant-tieng-anh-giao-tiep-cho-nguoi-di-lam": {
+  "h": "c0b8071cbab120c14e7b6d962b93ea88",
+  "d": "2026-12-31"
+ },
+ "/nghe-chuyen-vien-tuan-thu-compliance-officer-tieng-anh-giao-tiep-cho-nguoi-di-lam": {
+  "h": "57a8ace8262a2b7a89aa57bf03bcdfd7",
+  "d": "2026-12-31"
+ },
+ "/nghe-ky-thuat-vien-laboratory-technician-tieng-anh-giao-tiep-cho-nguoi-di-lam": {
+  "h": "c1e79d61f2ab0581502e2dde27c4149c",
+  "d": "2026-12-31"
+ },
+ "/nghe-tro-ly-nghien-cuu-research-assistant-tieng-anh-giao-tiep-cho-nguoi-di-lam": {
+  "h": "3f647814afca00e47918bb9a0cdfe9d4",
+  "d": "2026-12-31"
+ },
+ "/nghe-chuyen-vien-quy-trinh-process-specialist-tieng-anh-giao-tiep-cho-nguoi-di-lam": {
+  "h": "dbccb1905f3da3383d87edc9b044cba6",
+  "d": "2026-12-31"
+ },
+ "/nghe-chuyen-vien-phan-tich-analyst-tieng-anh-giao-tiep-cho-nguoi-di-lam": {
+  "h": "a6a735506a595a65ba730ef74bcc96a4",
+  "d": "2026-12-31"
+ },
+ "/nghe-chuyen-vien-du-lieu-data-specialist-tieng-anh-giao-tiep-cho-nguoi-di-lam": {
+  "h": "f046ab2b7753c8aa2750ce6c4fa123e3",
+  "d": "2026-12-31"
+ },
+ "/nghe-ky-thuat-vien-engineering-technician-tieng-anh-giao-tiep-cho-nguoi-di-lam": {
+  "h": "f45cdbfcda40ae8a61fb5e7faf4eec95",
+  "d": "2026-12-31"
+ },
+ "/nghe-ky-su-ung-dung-application-engineer-tieng-anh-giao-tiep-cho-nguoi-di-lam": {
+  "h": "83867bd38f8d92f3506b845b2c279747",
+  "d": "2026-12-31"
+ },
+ "/nghe-chuyen-vien-bao-tri-maintenance-specialist-tieng-anh-giao-tiep-cho-nguoi-di-lam": {
+  "h": "31878139e192bfbdd8849032e3375409",
+  "d": "2026-12-31"
+ },
+ "/nghe-ky-thuat-vien-san-xuat-production-technician-tieng-anh-giao-tiep-cho-nguoi-di-lam": {
+  "h": "43658c680c870fefc278eefc23ecad07",
+  "d": "2026-12-31"
+ },
+ "/nghe-chuyen-vien-chat-luong-quality-specialist-tieng-anh-giao-tiep-cho-nguoi-di-lam": {
+  "h": "72aeac819a3ccc3c20a7a411116a754f",
+  "d": "2026-12-31"
+ },
+ "/nghe-chuyen-vien-phat-trien-san-pham-product-developer-tieng-anh-giao-tiep-cho-nguoi-di-lam": {
+  "h": "392bd36d31459a23c87b64407a14e0a3",
+  "d": "2026-12-31"
+ },
+ "/nghe-ky-thuat-vien-thu-y-veterinary-technician-tieng-anh-giao-tiep-cho-nguoi-di-lam": {
+  "h": "8ec8631f165fad92d1ca741d3875722c",
+  "d": "2026-12-31"
+ },
+ "/nghe-chuyen-vien-suc-khoe-vat-nuoi-animal-health-officer-tieng-anh-giao-tiep-cho-nguoi-di-lam": {
+  "h": "0e5a03fd2deb8c58b799f00f2b2d4f56",
+  "d": "2026-12-31"
+ },
+ "/nghe-chuyen-vien-kiem-dich-animal-health-inspector-tieng-anh-giao-tiep-cho-nguoi-di-lam": {
+  "h": "ac821fc0d11edbbec4dd8e8f3b47dbfb",
+  "d": "2026-12-31"
+ },
+ "/nghe-nhan-vien-cong-tac-xa-hoi-social-worker-tieng-anh-giao-tiep-cho-nguoi-di-lam": {
+  "h": "9b33a5500f8b9fe066308455e19d6f80",
+  "d": "2026-12-31"
+ },
+ "/nghe-dieu-phoi-vien-du-an-project-coordinator-tieng-anh-giao-tiep-cho-nguoi-di-lam": {
+  "h": "accfc18a74c14b1a61345afecf50d97a",
+  "d": "2026-12-31"
+ },
+ "/nghe-chuyen-vien-ho-tro-support-officer-tieng-anh-giao-tiep-cho-nguoi-di-lam": {
+  "h": "2e02987b226834dea52d485a60d4acd4",
+  "d": "2026-12-31"
+ },
+ "/nghe-dieu-phoi-vien-logistics-logistics-coordinator-tieng-anh-giao-tiep-cho-nguoi-di-lam": {
+  "h": "0d1351c9f9c0395c9d3f8c578923ae80",
+  "d": "2026-12-31"
+ },
+ "/nghe-giam-sat-kho-warehouse-supervisor-tieng-anh-giao-tiep-cho-nguoi-di-lam": {
+  "h": "ec14eec0da823378f107550761a31191",
+  "d": "2026-12-31"
+ },
+ "/nghe-dieu-phoi-van-tai-transport-dispatcher-tieng-anh-giao-tiep-cho-nguoi-di-lam": {
+  "h": "e445e1a733fc0f1b38a39d1de57ec5b6",
+  "d": "2026-12-31"
+ },
+ "/nghe-chuyen-vien-moi-truong-environmental-officer-tieng-anh-giao-tiep-cho-nguoi-di-lam": {
+  "h": "9d2108009b1d056f9c8ea51feb22c38f",
+  "d": "2026-12-31"
+ },
+ "/nghe-chuyen-vien-danh-gia-environmental-consultant-tieng-anh-giao-tiep-cho-nguoi-di-lam": {
+  "h": "85ce39adc9e0b42536f060d7ec24ab7d",
+  "d": "2026-12-31"
+ },
+ "/nghe-chuyen-vien-tuan-thu-moi-truong-compliance-specialist-tieng-anh-giao-tiep-cho-nguoi-di-lam": {
+  "h": "8853867ce2b0f6445cf9c2ca55ae630c",
+  "d": "2026-12-31"
+ },
+ "/nghe-chuyen-vien-hanh-chinh-administration-officer-tieng-anh-giao-tiep-cho-nguoi-di-lam": {
+  "h": "149bb4197726597cca250882733b637d",
+  "d": "2026-12-31"
+ },
+ "/nghe-chuyen-vien-hau-can-logistics-officer-tieng-anh-giao-tiep-cho-nguoi-di-lam": {
+  "h": "5ced492969fe9096d5ced0c07d3e8e35",
+  "d": "2026-12-31"
+ },
+ "/nghe-dieu-phoi-vien-an-toan-safety-coordinator-tieng-anh-giao-tiep-cho-nguoi-di-lam": {
+  "h": "991721ae6c55ee0e9f859c87ac99e7a3",
+  "d": "2026-12-31"
+ },
+ "/nghe-chuyen-vien-phan-tich-policy-analyst-tieng-anh-giao-tiep-cho-nguoi-di-lam": {
+  "h": "d1d5e5b3b09e859cf25eb7252148711a",
+  "d": "2026-12-31"
+ },
+ "/nghe-dieu-phoi-vien-nghien-cuu-research-coordinator-tieng-anh-giao-tiep-cho-nguoi-di-lam": {
+  "h": "acbeb2ac45f6fab3ef477be7fef07a21",
+  "d": "2026-12-31"
+ },
+ "/nghe-dieu-phoi-vien-van-hanh-operations-coordinator-tieng-anh-giao-tiep-cho-nguoi-di-lam": {
+  "h": "0ebb5b5c3fe7b4a8339193e6ec16a7e8",
+  "d": "2026-12-31"
+ },
+ "/nghe-chuyen-vien-trai-nghiem-khach-hang-cx-specialist-tieng-anh-giao-tiep-cho-nguoi-di-lam": {
+  "h": "ba1b0e74921619c87e2660fca0a89d6b",
+  "d": "2026-12-31"
+ },
+ "/nghe-quan-ly-dich-vu-service-manager-tieng-anh-giao-tiep-cho-nguoi-di-lam": {
+  "h": "466b03ad83fa2ab16575ef8f27b12bf5",
+  "d": "2026-12-31"
  }
 }

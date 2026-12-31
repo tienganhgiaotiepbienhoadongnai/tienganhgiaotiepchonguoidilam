@@ -2,8 +2,8 @@ const DATA=window.SITE_DATA;
 const fields=DATA.fields, majors=DATA.majors;
 const $=s=>document.querySelector(s)||document.createElement('input');
 const slug=t=>t.toLowerCase().normalize('NFD').replace(/[\u0300-\u036f]/g,'').replace(/đ/g,'d').replace(/[^a-z0-9]+/g,'-').replace(/^-|-$/g,'');
-const majorUrl=c=>'/nganh-'+slug(majors.find(m=>m.code===c).vi);
-const careerUrl=x=>'/nghe-'+slug(x.title+' '+x.code);
+const majorUrl=c=>'/nganh-'+slug(majors.find(m=>m.code===c).vi)+'-tieng-anh-giao-tiep-cho-nguoi-di-lam';
+const careerUrl=x=>'/nghe-'+slug(x.title)+'-tieng-anh-giao-tiep-cho-nguoi-di-lam';
 let activeField='all';
 const savedKey='binec2_saved_majors';
 const getSaved=()=>{try{return JSON.parse(localStorage.getItem(savedKey)||'[]')}catch(e){return []}};
@@ -54,7 +54,7 @@ function showMajor(code){
  <h3>5. Tình huống thực tế · Real-life workplace situations</h3>${situations}
  <h3>6. Luyện tập và ôn tập · Practice & review</h3>${practice}
  <p class="translation">Ghi chú học thuật · Academic note: Các lộ trình bổ sung là chương học tham khảo được biên soạn để hỗ trợ học tiếng Anh chuyên ngành; mã REF là mã nội bộ, không thay thế mã ngành tuyển sinh. Nội dung cần được đối chiếu với chương trình đào tạo và quy định chuyên môn của từng cơ sở trước khi sử dụng như tài liệu chính thức.</p>`;
- $('#back').onclick=()=>{if(document.body.dataset.pm){location.href='/thu-vien';return}$('#detail').classList.add('hidden');$('#majorGrid').scrollIntoView({behavior:'smooth',block:'start'})};
+ $('#back').onclick=()=>{if(document.body.dataset.pm){location.href='/thu-vien-tieng-anh-giao-tiep-cho-nguoi-di-lam';return}$('#detail').classList.add('hidden');$('#majorGrid').scrollIntoView({behavior:'smooth',block:'start'})};
  $('#saveMajor').onclick=()=>{let a=getSaved();a=a.includes(m.code)?a.filter(x=>x!==m.code):[...a,m.code];setSaved(a);$('#saveMajor').classList.toggle('saved',a.includes(m.code));$('#saveMajor').textContent=a.includes(m.code)?'★ Đã lưu':'☆ Lưu học liệu';$('#resultCount').textContent=`Hiển thị ${document.querySelectorAll('.major-card').length}/${majors.length} ngành và lộ trình · ${a.length} mục đã lưu`;};
  $('#printMajor').onclick=()=>window.print();
  $('#shareMajor').onclick=async()=>{const url=location.origin+majorUrl(m.code);try{if(navigator.share)await navigator.share({title:m.vi+' · '+m.en,text:'Học liệu BINEC: '+m.vi+' / '+m.en,url});else if(navigator.clipboard){await navigator.clipboard.writeText(url);$('#shareMajor').textContent='Đã sao chép liên kết';}}catch(e){}};
@@ -138,7 +138,7 @@ function showCareer(index){
  <h3>6. Hội thoại tham khảo · Workplace dialogues</h3><div class="detail-columns">${dialogue||'<div class="detail-box"><p>Chọn hội thoại trong hồ sơ ngành liên quan, phân vai, đổi thông tin và thực hiện lại không nhìn văn bản.</p></div>'}</div>
  <h3>7. Bài tập dự án nghề nghiệp · Performance task</h3><div class="detail-box"><b>Tình huống</b><p>Bạn nhận được một yêu cầu công việc có một số thông tin chưa rõ. Hãy đọc yêu cầu, nghe/đọc phần cập nhật, đặt câu hỏi để xác nhận, đề xuất bước xử lý và viết email tóm tắt thỏa thuận.</p><b>Tiêu chí hoàn thành</b><ul><li>Thông tin chính xác và không tự suy diễn dữ kiện còn thiếu.</li><li>Câu hỏi rõ ràng, lịch sự; phản hồi đúng trọng tâm.</li><li>Bài nói có cấu trúc, dễ theo dõi.</li><li>Email nêu rõ việc cần làm, người phụ trách và thời hạn nếu đã được cung cấp.</li></ul></div>
  <p class="site-note">Lưu ý: hồ sơ nghề nghiệp là lộ trình học tiếng Anh ứng dụng được phát triển từ dữ liệu ngành hiện có. Nhiệm vụ minh họa cần được chuyên gia nghề nghiệp/đơn vị sử dụng lao động thẩm định trước khi dùng như mô tả công việc chính thức.</p>`;
- $('#careerBack').onclick=()=>{if(document.body.dataset.pc){location.href='/nghe-nghiep';return}$('#careerDetail').classList.add('hidden');activeCareerIndex=-1;renderCareers();$('#careerGrid').scrollIntoView({behavior:'smooth',block:'start'});};
+ $('#careerBack').onclick=()=>{if(document.body.dataset.pc){location.href='/nghe-nghiep-tieng-anh-giao-tiep-cho-nguoi-di-lam';return}$('#careerDetail').classList.add('hidden');activeCareerIndex=-1;renderCareers();$('#careerGrid').scrollIntoView({behavior:'smooth',block:'start'});};
  $('#careerDetail').scrollIntoView({behavior:'smooth',block:'start'});
 }
 function setupCareerFilters(){
